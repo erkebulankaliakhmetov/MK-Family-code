@@ -329,3 +329,65 @@ def transcribe(data, mime, language="auto"):
         EOFError,
     ):
         return None
+
+# Cloud Whisper via Groq
+import os
+
+_local_voice_ready = voice_ready
+_local_transcribe = transcribe
+
+
+def voice_ready():
+    return bool(os.getenv("GROQ_API_KEY")) or _local_voice_ready()
+
+
+def transcribe(data, mime, language="auto"):
+    key = os.getenv("GROQ_API_KEY")
+
+    if not key:
+        return _local_transcribe(data, mime, language)
+
+    mime = mime.split(";")[0].strip().lower()
+
+    if (
+        mime not in MIMES
+        or not 0 < len(data) <= MAX_AUDIO
+        or language not in ("auto", "ru", "kk")
+    ):
+        return None
+
+    params = {
+        "model": "whisper-large-v3-turbo",
+        "temperature": "0",
+        "response_format": "json",
+    }
+
+    if language != "auto":
+        params["language"] = language
+
+    try:
+        response = httpx.post(
+            "https://api.groq.com/openai/v1/audio/transcriptions",
+            headers={"Authorization": f"Bearer {key}"},
+            files={
+                "file": (
+                    f"voice.{MIMES[mime]}",
+                    data,
+                    mime,
+                )
+            },
+            data=params,
+            timeout=45,
+            trust_env=False,
+        )
+
+        response.raise_for_status()
+        text = response.json().get("text", "").strip()
+
+        if not text or len(text) > 850 or card_data(text):
+            return None
+
+        return text
+
+    except (httpx.HTTPError, ValueError, TypeError):
+        return None
