@@ -18,7 +18,21 @@ from .language import (
     restricted,
     translation_request,
 )
-from .menu import DEL, MENU, REST, TITLES, norm, related_query, search, tokens
+from .menu import (
+    DEL,
+    DETAILS,
+    DISH_TYPES,
+    MENU,
+    PROTEIN_FAMILY,
+    REST,
+    TITLES,
+    keep_ingredients,
+    norm,
+    protein_terms,
+    related_query,
+    search,
+    tokens,
+)
 from .recommend import bundles, candidates, mild_ok, serves, upsell
 from .rules import (
     State,
@@ -33,7 +47,7 @@ from .rules import (
 )
 from .security import attack, card_data
 from .selection import match_list, parse_list
-from .translation import food_query
+from .translation import PAIRS, food_query
 
 
 @dataclass
@@ -1040,6 +1054,132 @@ def favorite_action(s, z, now):
     )
 
 
+def _dish_heads(q):
+    return list(
+        dict.fromkeys(
+            w
+            for w in food_query(q).split()
+            if w in DISH_TYPES or w in {"рис", "дурум", "стейк", "пиде"}
+        )
+    )
+
+
+def _food_label(word, lang):
+    return PAIRS.get(word, (word, word))[lang == "kk"]
+
+
+_PROTEIN_WORD = "(?:" + "|".join(PROTEIN_FAMILY) + ")"
+_DISH_WORD = "(?:" + "|".join(sorted(DISH_TYPES)) + ")"
+_REJECTED = re.compile(
+    rf"\b(?:не (?:хочу |надо |нужен |нужна |люблю |нравится |предлагай(?:те)? )?|вместо )(?:{_DISH_WORD} )?(?:из |с |со )?({_PROTEIN_WORD})\b"
+    rf"|\b({_PROTEIN_WORD}) (?:емес|керек емес|унам\w*|не хочу|не надо|не люблю)\b"
+)
+
+
+def _refine_food(s, q, words):
+    """Resolve a correction once, before deciding whether this is a list."""
+    rejected = {a or b for a, b in _REJECTED.findall(words)}
+    if rejected:
+        positive = set(protein_terms(q)) - rejected
+        if len(positive) != 1:
+            return "", True
+        q = " ".join(
+            dict.fromkeys(
+                w
+                for w in food_query(q).split()
+                if w not in rejected
+                and w
+                not in {
+                    "вместо",
+                    "нет",
+                    "но",
+                    "люблю",
+                    "нравится",
+                    "жок",
+                    "емес",
+                    "унайды",
+                    "дурысы",
+                    "лучше",
+                    "имел",
+                    "виду",
+                    "говорил",
+                    "говорила",
+                }
+            )
+        )
+    previous = _dish_heads(s.query)
+    if (
+        len(previous) == 1
+        and not s.requested
+        and not s.cart
+        and (
+            s.choices
+            or s.offer
+            or s.waiting == "protein"
+            or re.search(r"\b(?:из|со|с|ше|именно|только)\b", words)
+            or rejected
+        )
+    ):
+        # «А из баранины?» carries the dish and quantity across turns.
+        tail = re.sub(
+            r"^(?:нет |лучше |теперь |жок |давай |говорил |просил |верни )+", "", q
+        )
+        if tail in DETAILS and re.search(r"^(?:а |ал )?(?:с |со |из )", words):
+            return previous[0] + " " + tail, True
+        if tail in PROTEIN_FAMILY and not re.search(
+            r"\b(?:блюд\w*|друг\w*|тагам\w*|баска|добав\w*|беру|закаж\w*|кос)\b", words
+        ):
+            return previous[0] + " " + tail, True
+    return q, bool(rejected)
+
+
+def _food_parts(parts, q):
+    # «Пицца с курицей и грибами» is one dish when the whole name matches.
+    if len(parts) < 2:
+        return parts
+    heads = _dish_heads(q)
+    if (
+        heads
+        and all(n == 1 for _, n in parts)
+        and (
+            any(sorted(tokens(q)) == sorted(tokens(d.name)) for d in search(q))
+            or (heads[0] == "рис" and len(tokens(q)) == 2 and search(q))
+            or (len(parts) == 2 and parts[-1][0] in DETAILS and search(q))
+        )
+    ):
+        return []
+    # «Шашлык из баранины и из курицы» shares one noun across both items.
+    if len(heads) == 1 and all(len(protein_terms(part)) == 1 for part, _ in parts):
+        return [
+            (heads[0] + " " + part if part in PROTEIN_FAMILY else part, n)
+            for part, n in parts
+        ]
+    return parts
+
+
+def _missing_food(s, q, events):
+    # Never silently switch meat, including when a particular combination is
+    # sold out. Offer a new search only after the guest chooses to broaden it.
+    kinds = _dish_heads(q)
+    proteins = protein_terms(q)
+    msg = s.tr(
+        "Точного совпадения в меню нет. Уточните блюдо или спросите оператора о составе.",
+        "Мәзірде дәл сәйкестік жоқ. Тағамды нақтылаңыз немесе құрамын оператордан сұраңыз.",
+    )
+    buttons = []
+    if len(kinds) == 1 and len(proteins) == 1:
+        kind, meat = kinds[0], proteins[0]
+        label = _food_label(meat, s.lang)
+        title = _food_label(kind, s.lang)
+        msg = s.tr(
+            f"По запросу «{title} + {label}» нет точного совпадения со всеми пожеланиями. Для поиска других блюд напишите «{label}».",
+            f"«{title} + {label}» сұранысына толық сай нұсқа табылмады. Басқа тағамдарды көру үшін «{label}» деп жазыңыз.",
+        )
+        buttons.append([s.tr("Другие блюда", "Басқа тағамдар"), label])
+    buttons.append(["Оператор", "Оператор"])
+    return Reply(msg, buttons=buttons, events=events)
+
+
 def recommend(s, q, now, group=False, info=False, ai_ok=False):
     tr = s.tr
     prefix = ""
@@ -1067,6 +1207,8 @@ def recommend(s, q, now, group=False, info=False, ai_ok=False):
         )
     if not selection and q:
         events.append(("missing", q[:60]))
+        if keep_ingredients(q):
+            return _missing_food(s, q, events)
         prefix = tr(
             "Точного совпадения в меню восьми ресторанов нет. ",
             "Мәзірде дәл сәйкестік жоқ. ",
@@ -1152,6 +1294,14 @@ def recommend(s, q, now, group=False, info=False, ai_ok=False):
                         "Себеттегі сан мен тағам түрлерін тексеріңіз.",
                     )
                 )
+        # Keep a hearty match first and also show an affordable option when
+        # portion size would otherwise fill the page with one restaurant.
+        proteins = protein_terms(q)
+        if s.mood == "hearty" and len(proteins) == 1 and not (s.low_first or info):
+            cheapest = min(selection, key=price_after_adding)
+            if len(selection) > 2 and cheapest not in selection[:2]:
+                selection.remove(cheapest)
+                selection.insert(1, cheapest)
         for d in selection:
             if not info and s.budget and price_after_adding(d) > s.budget:
                 continue
@@ -1213,6 +1363,22 @@ def recommend(s, q, now, group=False, info=False, ai_ok=False):
             f"Блюда до {money(s.budget)}.\n",
             f"{money(s.budget)}-ге дейінгі тағамдар.\n",
         )
+    requested_protein = protein_terms(q)
+    focused = len(requested_protein) == 1 and not group and not info
+    if focused:
+        label = _food_label(requested_protein[0], s.lang)
+        if s.mood == "hearty" and not s.low_first and items[0]["portion"]:
+            first = items[0]
+            price = money(first["price"] * first["qty"])
+            prefix += tr(
+                f"Советую «{first['name']}» из {first['restaurant']}. {first['qty']} × {first['portion']} — {price}.\n",
+                f"{first['restaurant']} мейрамханасынан «{first['name_kk']}» ұсынамын. {first['qty']} × {first['portion']} — {price}.\n",
+            )
+        if any(not protein_terms(i["name"]) for i in items):
+            prefix += tr(
+                f"По составу из меню — {label}.\n",
+                f"Мәзір сипаттамасында «{label}» көрсетілген.\n",
+            )
     plan = ai.phrasing(s, items) if ai_ok else None
     if plan:
         prefix += plan[0] + ".\n"
@@ -1242,7 +1408,10 @@ def recommend(s, q, now, group=False, info=False, ai_ok=False):
                 if q
                 else tr("Мой выбор", "Таңдауым")
             )
-            parts.append(why + " · " + r + " (" + cuisine + ")" + slot_note(s, r, now))
+            parts.append(
+                (r if focused else why + " · " + r + " (" + cuisine + ")")
+                + slot_note(s, r, now)
+            )
             last = r
         parts.append(("" if group else str(idx) + ". ") + rows_text([i], lang=s.lang))
         d = MENU[i["id"]]
@@ -1271,7 +1440,10 @@ def recommend(s, q, now, group=False, info=False, ai_ok=False):
             or d.spiciness_note
             and ("пер" in d.spiciness_note or "пикант" in d.spiciness_note)
         ):
-            parts.append(heat_note(d, s.lang == "kk"))
+            note = heat_note(d, s.lang == "kk")
+            if focused and len(items) > 1:
+                note = tr(f"Вариант {idx}. ", f"{idx}-нұсқа. ") + note
+            parts.append(note)
     if not group and not info and s.choices:
         buttons = [
             [
@@ -1809,6 +1981,11 @@ def compare_options(s, words, now):
         ),
         "",
     )
+    heads = _dish_heads(words)
+    if len(heads) == 1 and len(protein_terms(words)) == 1:
+        term = heads[0] + " " + protein_terms(words)[0]
+    elif not term and len(heads) == 1:
+        term = heads[0]
     if not term:
         return Reply(tr("Какое блюдо сравнить?", "Қай тағамды салыстырайын?"))
     pool = [
@@ -2546,6 +2723,10 @@ def handle(s, text, now, voice=False):
         "баска нускалар",
         "more",
     )
+    if s.waiting == "protein" and (cheap or more):
+        return Reply(
+            tr("Сначала уточните, какое мясо хотите.", "Алдымен ет түрін таңдаңыз.")
+        )
     if (
         (cheap or more)
         and s.waiting not in FLOW
@@ -3082,6 +3263,58 @@ def handle(s, text, now, voice=False):
         else []
     )
     words = menu_words(text)
+    refinement = False
+    if (
+        not personal
+        and s.waiting not in FLOW
+        and not requested_title(text)
+        and not re.search(r"\bmk\d+\b", z)
+        and (protein_terms(q) or q in DETAILS)
+    ):
+        q, refinement = _refine_food(s, q, words)
+        if refinement:
+            parts = []
+            if not q:
+                s.choices = []
+                s.offer = {}
+                s.requested = []
+                heads = _dish_heads(query_of(text)) or _dish_heads(s.query)
+                s.query = heads[0] if len(heads) == 1 else ""
+                s.waiting = "protein"
+                return Reply(
+                    tr(
+                        "Какое мясо выбрать? Напишите, из чего приготовить блюдо.",
+                        "Қандай ет керек? Қай еттен дайындағанын қалайсыз?",
+                    )
+                )
+        else:
+            parts = _food_parts(parts, q)
+            if (
+                len(_dish_heads(q)) == 1
+                and len(set(protein_terms(q))) == 2
+                and re.search(r"\b(?:или|либо|немесе)\b", words)
+            ):
+                kind = _dish_heads(q)[0]
+                s.choices, s.requested, s.offer, s.query = [], [], {}, kind
+                s.waiting = "protein"
+                s.choice_qty = 1
+                if p["budget"] is not None and 1 <= p["budget"] <= 10000000:
+                    s.budget = p["budget"]
+                buttons = [
+                    [
+                        _food_label(item, s.lang),
+                        _food_label(kind, s.lang) + " " + _food_label(item, s.lang),
+                    ]
+                    for item in dict.fromkeys(protein_terms(q))
+                ]
+                a, b = (btn[0] for btn in buttons)
+                return Reply(
+                    tr(
+                        f"Какой вариант показать первым — {a} или {b}?",
+                        f"Алдымен қайсысын көрсетейін — {a} әлде {b}?",
+                    ),
+                    buttons=buttons,
+                )
     basket_request = None
     if s.waiting not in FLOW and z not in TITLES:
         if re.search(
@@ -3144,6 +3377,7 @@ def handle(s, text, now, voice=False):
                 and re.search(r"карным|калтамда|у меня всего|всего \d+ тенге", z)
             )
             and not search(q)
+            and not keep_ingredients(q)
             and not parts
         ):
             q = ""
@@ -3155,11 +3389,16 @@ def handle(s, text, now, voice=False):
             and not s.cart
             and not parts
             and not search(q)
+            and not keep_ingredients(q)
             and re.search("жеткизу акысын|с учетом доставки", z)
         ):
             q = ""
     special = personal or (
-        meal_parts(s, words, p["guests"] or s.guests) if s.waiting not in FLOW else None
+        meal_parts(s, words, p["guests"] or s.guests)
+        if s.waiting not in FLOW
+        and not refinement
+        and not (parts and _dish_heads(q) and len(protein_terms(q)) >= 2)
+        else None
     )
     if isinstance(personal, list):
         count = guest_count(personal)
@@ -3203,6 +3442,7 @@ def handle(s, text, now, voice=False):
     if (
         q
         and not parts
+        and not keep_ingredients(q)
         and not (meal_request and (hot_request or mild_request))
         and not text.startswith("/")
         and s.waiting not in FLOW
@@ -3402,6 +3642,8 @@ def handle(s, text, now, voice=False):
                 "\nСусынның температурасын оператордан нақтылаңыз.",
             )
         return result
+    if s.waiting == "protein" and not q and (p["budget"] or p["guests"]):
+        return Reply(tr("Учту. Какое мясо выбрать?", "Ескеремін. Қай етті таңдайсыз?"))
     if s.requested and not q and (p["budget"] or p["guests"]):
         if p["guests"]:
             if (
@@ -3468,10 +3710,14 @@ def handle(s, text, now, voice=False):
     if p["rest"] and not q and not p["guests"] and not p["budget"]:
         return recommend(s, "", now, ai_ok=bool(model))
     # «Қосылған» means “with” in a dish name, not a request to add it.
-    is_add = z not in TITLES and bool(
-        re.search(
-            r"\b(добав\w*|закаж\w*|беру|полож\w*|кос|косшы|косыныз(?:шы)?|аламын|хочу заказать)\b",
-            z,
+    is_add = (
+        not refinement
+        and z not in TITLES
+        and bool(
+            re.search(
+                r"\b(добав\w*|закаж\w*|беру|полож\w*|кос|косшы|косыныз(?:шы)?|аламын|хочу заказать)\b",
+                z,
+            )
         )
     )
     count = quantity(text)
@@ -3500,6 +3746,8 @@ def handle(s, text, now, voice=False):
             count = int(m[1])
         elif p["budget"] and count == p["budget"]:
             count = None
+    if refinement and count is None and not s.guests:
+        count = s.choice_qty
     if count is not None and not 1 <= count <= 100:
         return Reply(
             tr("Допустимое количество от 1 до 100.", "1–100 данаға дейін."),
@@ -3567,7 +3815,7 @@ def handle(s, text, now, voice=False):
             )
         return out
     s.waiting = ""
-    s.query = q[:90]
+    s.query = q if len(q) <= 180 else ""
     full = not basket_request and bool(
         not q or (s.guests and s.guests > 1 and not s.cart)
     )

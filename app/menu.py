@@ -11,7 +11,7 @@ from pydantic import BaseModel, ConfigDict, Field, PositiveInt
 from rapidfuzz import fuzz
 
 from .config import ROOT
-from .ingredients import conflict, hints
+from .ingredients import conflict, hints, mentioned_ingredients
 from .inventory import Inventory
 from .translation import WORDS, food_query, norm
 
@@ -195,7 +195,7 @@ ALIASES = [
     ("wok point", "вок поинт", "вок пойнт", "вокпоинт"),
     ("friday", "фрайдей", "фрайдэй"),
     ("nan cakes bakes", "нан кейкс", "nan", "нан кейк"),
-    ("afsona", "афсона"),
+    ("afsona", "афсона", "афсоны", "афсоне"),
     (
         "afsona family",
         "афсона фэмили",
@@ -244,6 +244,44 @@ SYN = {
     "пельмени": ["чучвара"],
 }
 TOKENS = {norm(a): k for k, aa in SYN.items() for a in aa}
+
+# Menu hints use ingredient families, while the text index also uses stems.
+# Keep both levels: "семга" must still match the fish species in the name.
+PROTEIN_FAMILY = {
+    "курица": "курица",
+    "чикен": "курица",
+    "цыпленок": "курица",
+    "говядина": "говядина",
+    "телятина": "говядина",
+    "баранина": "баранина",
+    "ягненок": "баранина",
+    "конина": "конина",
+    "рыба": "рыба",
+    "лосось": "рыба",
+    "семга": "рыба",
+    "осетрина": "рыба",
+    "форель": "рыба",
+    "тунец": "рыба",
+    "судак": "рыба",
+    "креветки": "морепродукты",
+    "морепродукты": "морепродукты",
+}
+_INDEX_PROTEINS = {TOKENS.get(k, k): v for k, v in PROTEIN_FAMILY.items()}
+
+
+def protein_terms(q):
+    return [w for w in food_query(q).split() if w in PROTEIN_FAMILY]
+
+
+def keep_ingredients(q):
+    """A similar dish is a bad substitute for an explicit protein request."""
+    return bool(
+        protein_terms(q)
+        or re.search(
+            r"\b(?:баран|говяж|говяд|курин|куриц|конин|ягн|инд[ею]|свин|утк|крол|верблю|оленин|казы|коян|шошка|уйрек|туйе|куркетауык|мяс|тофу)\w*",
+            norm(q),
+        )
+    )
 
 
 KNOWN = {TOKENS.get(w, w) for w in WORDS.values()} | set(TOKENS.values())
@@ -324,18 +362,79 @@ def search(q):
     return _search(q, MENU.revision.get())
 
 
+# Only use positive, literal mentions to refine an already named dish.
+# The ingredients are hints from the restaurant, never an allergy guarantee.
+DETAILS = {
+    "грибы",
+    "тыква",
+    "картофель",
+    "лук",
+    "помидор",
+    "чеснок",
+    "овощи",
+    "морковь",
+    "нут",
+    "изюм",
+    "яйцо",
+    "перец",
+    "сыр",
+    "зелень",
+    "баклажан",
+    "лапша",
+    "филе",
+    "корейка",
+    "мякоть",
+    "грудка",
+    "бедро",
+    "крылышки",
+    "углях",
+    "гриль",
+    "креветки",
+    "кальмар",
+    "форель",
+}
+
+
+@lru_cache(maxsize=2000)
+def menu_details(d):
+    text = norm(mentioned_ingredients(d.composition or d.description))
+    text = re.split(r"\b(?:без|вместо|по желанию|можно добавить|не содержит)\b", text)[
+        0
+    ]
+    text = re.sub(r"\b(?:картофелем|картошечкой)\b", "картофель", text)
+    text = re.sub(r"\bнут(?:ом|а)\b", "нут", text)
+    text = re.sub(r"\bизюм(?:ом|а)\b", "изюм", text)
+    return frozenset(food_query(text).split())
+
+
 @lru_cache(maxsize=256)
 def _search(q, revision):
     if q.upper() in ALL:
         return [MENU[q.upper()]] if q.upper() in MENU else []
-    want = tokens(q)[:10]
+    want = tokens(q)
     if not want:
         return []
     exact = {dish.id for dish in TITLES.get(norm(q), ())}
+    if len(want) > 12:
+        return sorted(
+            (MENU[k] for k in exact if k in MENU), key=lambda d: (d.price_kzt, d.id)
+        )
+    required = {_INDEX_PROTEINS[w] for w in want if w in _INDEX_PROTEINS}
+    anchored = bool(DISH_TYPES.intersection(want) or required)
     found = []
     for d in MENU.values():
         if d.id in exact:
             found.append((-120, d.price_kzt, d.id, d))
+            continue
+        # A mixed platter or a generic "meat" description cannot stand in for
+        # one requested meat. Explicit menu titles and IDs are still reachable.
+        # Preserve literal name conflicts for the operator handoff. They
+        # remain excluded from recommendations by mild_ok().
+        if (
+            required
+            and dish_proteins(d) != required
+            and not (want == tokens(d.name) and conflict(d))
+        ):
             continue
         name, cat = index(d)
         scores = []
@@ -372,6 +471,8 @@ def _search(q, revision):
                 "мангал",
             ):
                 score = max(score, max((similarity(w, b) - 5 for b in cat), default=0))
+            if score < 79 and anchored and w in DETAILS and w in menu_details(d):
+                score = 81
             if score < 79:
                 break
             scores.append(score)
@@ -383,6 +484,11 @@ def _search(q, revision):
             )
             found.append((-rank, d.price_kzt, d.id, d))
     return [x[-1] for x in sorted(found)]
+
+
+@lru_cache(maxsize=2000)
+def dish_proteins(d):
+    return frozenset(hints(d))
 
 
 # If a modifier cannot be satisfied, suggest the same type of dish only.
@@ -423,6 +529,8 @@ DISH_TYPES = {
 
 
 def related_query(q):
+    if keep_ingredients(q) or "шашлык" in tokens(q):
+        return ""
     words = food_query(q).split()
     for group in (DISH_TYPES, {"рис", "картофель"}, KNOWN):
         for word in words:
