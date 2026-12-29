@@ -1,0 +1,764 @@
+id,restaurant,category,name,price_kzt,old_price_kzt,portion,weight_g,volume_ml,composition,spicy,main_protein_auto,source_url
+MK001,Taksim Fast Food,Комбо,Обед с дурумом,3590,4059,,,,"дурум из курицы, фри, кола 0,5",,курица,https://aktobefood.kz/taksimfastfood
+MK002,Taksim Fast Food,Комбо,Сет куриных шашлыков,3790,6567,,,,"чопшиш из курицы, фри, компот",,курица,https://aktobefood.kz/taksimfastfood
+MK003,Taksim Fast Food,Комбо,Два бургера и наггетсы,7790,9436,,,,"чизбургер, чикенбургер, фри, наггетсы, кола 0,5 ×2",,курица,https://aktobefood.kz/taksimfastfood
+MK004,Taksim Fast Food,Комбо,Пицца и наггетсы,6490,7747,,,,"пицца Roma, наггетсы, фри, кола 0,5 ×2",,курица,https://aktobefood.kz/taksimfastfood
+MK005,Taksim Fast Food,Комбо,Кебаб на двоих,5990,6969,,,,"адана кебаб, чопшиш из курицы, лепёшка, компот ×2",,курица,https://aktobefood.kz/taksimfastfood
+MK006,Taksim Fast Food,Донер Кебаб,Чопшиш из баранины,3990,,440гр,440,,,,баранина,https://aktobefood.kz/taksimfastfood
+MK007,Taksim Fast Food,Донер Кебаб,Донер бокс из говядины,2990,,370гр,370,,,,говядина,https://aktobefood.kz/taksimfastfood
+MK008,Taksim Fast Food,Донер Кебаб,Чикен пилав,2990,,370гр,370,,,,курица,https://aktobefood.kz/taksimfastfood
+MK009,Taksim Fast Food,Донер Кебаб,Донер из курицы,2890,,490гр,490,,,,курица,https://aktobefood.kz/taksimfastfood
+MK010,Taksim Fast Food,Донер Кебаб,Чопшиш из курицы,2990,,660гр,660,,,,курица,https://aktobefood.kz/taksimfastfood
+MK011,Taksim Fast Food,Донер Кебаб,Изгара кофте,3490,,440гр,440,,,,,https://aktobefood.kz/taksimfastfood
+MK012,Taksim Fast Food,Донер Кебаб,Донер микс,3690,,490гр,490,,,,,https://aktobefood.kz/taksimfastfood
+MK013,Taksim Fast Food,Донер Кебаб,Донер из говядины,3990,,490гр,490,,,,говядина,https://aktobefood.kz/taksimfastfood
+MK014,Taksim Fast Food,Донер Кебаб,Адана кебаб,2890,,440гр,440,,,,,https://aktobefood.kz/taksimfastfood
+MK015,Taksim Fast Food,Дурум,Дурум бокс,8990,,1450гр,1450,,,,,https://aktobefood.kz/taksimfastfood
+MK016,Taksim Fast Food,Дурум,Адана дурум,3190,,418гр,418,,,,,https://aktobefood.kz/taksimfastfood
+MK017,Taksim Fast Food,Дурум,Дурум из говядины,2990,,390гр,390,,,,говядина,https://aktobefood.kz/taksimfastfood
+MK018,Taksim Fast Food,Дурум,Дурум из курицы,2990,,390гр,390,,,,курица,https://aktobefood.kz/taksimfastfood
+MK019,Taksim Fast Food,Дурум,Спайси дурум из говядины,2990,,420гр,420,,,да,говядина,https://aktobefood.kz/taksimfastfood
+MK020,Taksim Fast Food,Дурум,Чиз дурум,2490,,430гр,430,,,,,https://aktobefood.kz/taksimfastfood
+MK021,Taksim Fast Food,Дурум,Дурум из курицы со сливочным соусом,2590,,390гр,390,,,,курица,https://aktobefood.kz/taksimfastfood
+MK022,Taksim Fast Food,Бургер,Сэндвич-донер говядина,1890,,350гр,350,,,,говядина,https://aktobefood.kz/taksimfastfood
+MK023,Taksim Fast Food,Бургер,Сэндвич-донер курица,1590,,350гр,350,,,,курица,https://aktobefood.kz/taksimfastfood
+MK024,Taksim Fast Food,Бургер,Чизбургер,2790,,325гр,325,,,,,https://aktobefood.kz/taksimfastfood
+MK025,Taksim Fast Food,Бургер,Чикенбургер,2590,,320гр,320,,,,курица,https://aktobefood.kz/taksimfastfood
+MK026,Taksim Fast Food,Пицца/Пиде,Пиде из курицы,2390,,330гр,330,,,,курица,https://aktobefood.kz/taksimfastfood
+MK027,Taksim Fast Food,Пицца/Пиде,Пиде из говядины,2690,,330гр,330,,,,говядина,https://aktobefood.kz/taksimfastfood
+MK028,Taksim Fast Food,Пицца/Пиде,Пицца «Roma»,3690,,550гр,550,,,,,https://aktobefood.kz/taksimfastfood
+MK029,Taksim Fast Food,Пицца/Пиде,Пицца «Таксим»,3690,,580гр,580,,,,,https://aktobefood.kz/taksimfastfood
+MK030,Taksim Fast Food,Пицца/Пиде,Пицца «Нью-Йорк»,4790,,600гр,600,,,,,https://aktobefood.kz/taksimfastfood
+MK031,Taksim Fast Food,Пицца/Пиде,Пиде два сыра,2690,,330гр,330,,,,,https://aktobefood.kz/taksimfastfood
+MK032,Taksim Fast Food,Пицца/Пиде,Пицца с курицей карри и грибами TFF,3990,,530гр,530,,,,курица,https://aktobefood.kz/taksimfastfood
+MK033,Taksim Fast Food,Пицца/Пиде,Пицца «Маргарита»,2690,,480гр,480,,,,,https://aktobefood.kz/taksimfastfood
+MK034,Taksim Fast Food,Супы,Суп из чечевицы,1190,,400гр,400,,,,,https://aktobefood.kz/taksimfastfood
+MK035,Taksim Fast Food,Супы,Куриный бульон с лапшой и яйцом,1290,,450гр,450,,,,курица,https://aktobefood.kz/taksimfastfood
+MK036,Taksim Fast Food,Салат,Салат «Цезарь»,2190,,300гр,300,,,,,https://aktobefood.kz/taksimfastfood
+MK037,Taksim Fast Food,Салат,Салат чобан,1690,,300гр,300,,,,,https://aktobefood.kz/taksimfastfood
+MK038,Taksim Fast Food,Гарнир,Рис паровой,590,,150гр,150,,,,,https://aktobefood.kz/taksimfastfood
+MK039,Taksim Fast Food,Гарнир,Картофель фри,1190,,140гр,140,,,,,https://aktobefood.kz/taksimfastfood
+MK040,Taksim Fast Food,Гарнир,Наггетсы,1690,,200гр,200,,,,курица,https://aktobefood.kz/taksimfastfood
+MK041,Taksim Fast Food,Гарнир,Лепешка,390,,160гр,160,,,,,https://aktobefood.kz/taksimfastfood
+MK042,Taksim Fast Food,Гарнир,Картофель фри с сырным соусом,1490,,180гр,180,,,,,https://aktobefood.kz/taksimfastfood
+MK043,Taksim Fast Food,Напитки,Морс ягодный,800,,400мл,,400,,,,https://aktobefood.kz/taksimfastfood
+MK044,Taksim Fast Food,Напитки,Айран,690,,400мл,,400,,,,https://aktobefood.kz/taksimfastfood
+MK045,Taksim Fast Food,Напитки,Спрайт,950,,500мл,,500,,,,https://aktobefood.kz/taksimfastfood
+MK046,Taksim Fast Food,Напитки,Вода Бонаква,590,,500мл,,500,,,,https://aktobefood.kz/taksimfastfood
+MK047,Taksim Fast Food,Напитки,Сок Пико,590,,200мл,,200,,,,https://aktobefood.kz/taksimfastfood
+MK048,Taksim Fast Food,Напитки,Фанта,950,,500мл,,500,,,,https://aktobefood.kz/taksimfastfood
+MK049,Taksim Fast Food,Напитки,Кока-Кола,950,,500мл,,500,,,,https://aktobefood.kz/taksimfastfood
+MK050,Taksim Fast Food,Напитки,Фьюз Ти,890,,500мл,,500,,,,https://aktobefood.kz/taksimfastfood
+MK051,Wok Point,Комбо,Вок-ланч,3990,4770,,,,"воккер, онигири с курицей, кола 0,5",,курица,https://aktobefood.kz/wokpoint
+MK052,Wok Point,Комбо,Набор с раменом,3690,4470,,,,"чиз рамен, онигири с курицей, компот",,курица,https://aktobefood.kz/wokpoint
+MK053,Wok Point,Комбо,Коробочка с курицей,3490,4270,,,,"свит чили чикен, фри маленький, кола 0,5",да,курица,https://aktobefood.kz/wokpoint
+MK054,Wok Point,Комбо,Вок на двоих,7990,9950,,,,"воккер, Май тай, жареный цезарь, кола 0,5 ×2",,,https://aktobefood.kz/wokpoint
+MK055,Wok Point,Комбо,Суповое свидание,7990,9350,,,,"том ям, чиз рамен, краб-крем ролл, компот ×2",,морепродукты,https://aktobefood.kz/wokpoint
+MK056,Wok Point,Комбо,Дуэт с курицей,6490,7750,,,,"свит чили чикен, хани бата чикен, фри, кола 0,5 ×2",да,курица,https://aktobefood.kz/wokpoint
+MK057,Wok Point,Супы,Том-ям чикен,2890,,850гр,850,,,,курица,https://aktobefood.kz/wokpoint
+MK058,Wok Point,Супы,Кацу рамен,2990,,850гр,850,,,,курица,https://aktobefood.kz/wokpoint
+MK059,Wok Point,Супы,Чикен рамен,2790,,850гр,850,,,,курица,https://aktobefood.kz/wokpoint
+MK060,Wok Point,Супы,Чиз рамен,2790,,350гр,350,,,,,https://aktobefood.kz/wokpoint
+MK061,Wok Point,Супы,Том-ям,3390,,850гр,850,,,,,https://aktobefood.kz/wokpoint
+MK062,Wok Point,Супы,Токпокки WP,2890,,440гр,440,,,да,,https://aktobefood.kz/wokpoint
+MK063,Wok Point,Воккер,Жареный рис с курицей,2790,,440гр,440,,,,курица,https://aktobefood.kz/wokpoint
+MK064,Wok Point,Воккер,Воккер,3190,,440гр,440,,,,,https://aktobefood.kz/wokpoint
+MK065,Wok Point,Воккер,Май тай,2790,,440гр,440,,,,,https://aktobefood.kz/wokpoint
+MK066,Wok Point,Воккер,Кимчи бейс,3190,,480гр,480,,,да,,https://aktobefood.kz/wokpoint
+MK067,Wok Point,Воккер,Токио дрим,2990,,500гр,500,,,,,https://aktobefood.kz/wokpoint
+MK068,Wok Point,Воккер,Сомян,3190,,600гр,600,,,,,https://aktobefood.kz/wokpoint
+MK069,Wok Point,Воккер,Фунчоза,3190,,440гр,440,,,,,https://aktobefood.kz/wokpoint
+MK070,Wok Point,Воккер,Жареный рис с говядиной,2790,,440гр,440,,,,говядина,https://aktobefood.kz/wokpoint
+MK071,Wok Point,Кебабы,Кебаб из баранины,3490,,350гр,350,,,,баранина,https://aktobefood.kz/wokpoint
+MK072,Wok Point,Кебабы,Кебаб из курицы,2990,,350гр,350,,,,курица,https://aktobefood.kz/wokpoint
+MK073,Wok Point,Пицца,Пицца пепперони,3190,,550гр,550,,,,,https://aktobefood.kz/wokpoint
+MK074,Wok Point,Пицца,Пицца «Цезарь»,3190,,580гр,580,,,,,https://aktobefood.kz/wokpoint
+MK075,Wok Point,Пицца,Пицца «Маргарита»,2690,,520гр,520,,,,,https://aktobefood.kz/wokpoint
+MK076,Wok Point,Чикен,Хани бата чикен,2690,,240гр,240,,,,курица,https://aktobefood.kz/wokpoint
+MK077,Wok Point,Чикен,Яннём чикен,2690,,240гр,240,,,,курица,https://aktobefood.kz/wokpoint
+MK078,Wok Point,Чикен,Свит чили чикен,2690,,240гр,240,,,да,курица,https://aktobefood.kz/wokpoint
+MK079,Wok Point,Ролл/Бургер,Чикен ролл,2790,,450гр,450,,,,курица,https://aktobefood.kz/wokpoint
+MK080,Wok Point,Ролл/Бургер,Чизбургер,2790,,380гр,380,,,,,https://aktobefood.kz/wokpoint
+MK081,Wok Point,Ролл/Бургер,Чикенбургер,2590,,380гр,380,,,,курица,https://aktobefood.kz/wokpoint
+MK082,Wok Point,Ролл/Бургер,Биф ролл,3190,,400гр,400,,,,,https://aktobefood.kz/wokpoint
+MK083,Wok Point,Роллы,Онигири с лососем WP,1490,,130гр,130,,,,рыба,https://aktobefood.kz/wokpoint
+MK084,Wok Point,Роллы,Онигири с курицей WP,990,,130гр,130,,,,курица,https://aktobefood.kz/wokpoint
+MK085,Wok Point,Роллы,Вулкан,1790,,170гр,170,,,,,https://aktobefood.kz/wokpoint
+MK086,Wok Point,Роллы,Жареный «Цезарь»,2790,,320гр,320,,,,,https://aktobefood.kz/wokpoint
+MK087,Wok Point,Роллы,Голливуд,2990,,320гр,320,,,,,https://aktobefood.kz/wokpoint
+MK088,Wok Point,Роллы,Онигири краб-крем,990,,107гр,107,,,,морепродукты,https://aktobefood.kz/wokpoint
+MK089,Wok Point,Роллы,Поцелуи гейши,3990,,300гр,300,,,,,https://aktobefood.kz/wokpoint
+MK090,Wok Point,Роллы,Филадельфия,3390,,270гр,270,,,,,https://aktobefood.kz/wokpoint
+MK091,Wok Point,Роллы,Краб-крем ролл,1790,,370гр,370,,,,морепродукты,https://aktobefood.kz/wokpoint
+MK092,Wok Point,Роллы,Жареная «Филадельфия»,3690,,370гр,370,,,,,https://aktobefood.kz/wokpoint
+MK093,Wok Point,Напитки,Спрайт,950,,500мл,,500,,,,https://aktobefood.kz/wokpoint
+MK094,Wok Point,Напитки,Фьюз Ти,950,,500мл,,500,,,,https://aktobefood.kz/wokpoint
+MK095,Wok Point,Напитки,Сок Пико,590,,200мл,,200,,,,https://aktobefood.kz/wokpoint
+MK096,Wok Point,Напитки,Вода Бонаква,590,,500мл,,500,,,,https://aktobefood.kz/wokpoint
+MK097,Wok Point,Напитки,Фанта,950,,500мл,,500,,,,https://aktobefood.kz/wokpoint
+MK098,Wok Point,Напитки,Кока-Кола,950,,500мл,,500,,,,https://aktobefood.kz/wokpoint
+MK099,Wok Point,Закуски,Лепешка,350,,160гр,160,,,,,https://aktobefood.kz/wokpoint
+MK100,Wok Point,Закуски,Картофель фри,1190,,140гр,140,,,,,https://aktobefood.kz/wokpoint
+MK101,Wok Point,Соусы,Соус сырный,190,,25гр,25,,,,,https://aktobefood.kz/wokpoint
+MK102,Wok Point,Соусы,Соус томатный,190,,25гр,25,,,,,https://aktobefood.kz/wokpoint
+MK103,Friday,Бургер,Кацу бургер,2590,,300гр,300,,,,курица,https://aktobefood.kz/friday
+MK104,Friday,Чикен,Чикен кебаб (с жареным рисом),3190,,500гр,500,,,,курица,https://aktobefood.kz/friday
+MK105,Friday,Чикен,Чикен шницель (с жареным рисом),3190,,500гр,500,,,,курица,https://aktobefood.kz/friday
+MK106,Friday,Чикен,Кебаб с фри,3190,,430гр,430,,,,,https://aktobefood.kz/friday
+MK107,Friday,Чикен,Шницель с фри,3190,,425гр,425,,,,курица,https://aktobefood.kz/friday
+MK108,Friday,Роллы,Ролл «Цезарь» темпура,3390,,345гр,345,,,,,https://aktobefood.kz/friday
+MK109,Friday,Роллы,Ролл «Америка»,3590,,280гр,280,,,,,https://aktobefood.kz/friday
+MK110,Friday,Роллы,Ролл «Филадельфия»,3390,,270гр,270,,,,,https://aktobefood.kz/friday
+MK111,Friday,Роллы,Ролл «Филадельфия» жареная,3690,,376гр,376,,,,,https://aktobefood.kz/friday
+MK112,Friday,Роллы,Ролл «Цезарь»,2790,,300гр,300,,,,,https://aktobefood.kz/friday
+MK113,Friday,Роллы,Ролл «Чикен лава»,2760,,330гр,330,,,,курица,https://aktobefood.kz/friday
+MK114,NAN Cakes&Bakes,Завтраки,ДРАНИКИ ИЗ КАРТОФЕЛЯ С ЛОСОСЕМ,4790,,480гр,480,,,,рыба,https://aktobefood.kz/cakesbakes
+MK115,NAN Cakes&Bakes,Завтраки,ЗАВТРАК НА СКОВОРОДЕ,4490,,550гр,550,,,,,https://aktobefood.kz/cakesbakes
+MK116,NAN Cakes&Bakes,Завтраки,ЗАВТРАК НАН ПАНКЕЙК,3990,,710гр,710,,,,,https://aktobefood.kz/cakesbakes
+MK117,NAN Cakes&Bakes,Завтраки,ЗАВТРАК С ГРЕНКАМИ,3290,,495гр,495,,,,,https://aktobefood.kz/cakesbakes
+MK118,NAN Cakes&Bakes,Завтраки,КЛАССИЧЕСКИЙ ОМЛЕТ,1990,,456гр,456,,,,,https://aktobefood.kz/cakesbakes
+MK119,NAN Cakes&Bakes,Завтраки,МЕНЕМЕН,2490,,700гр,700,,,,,https://aktobefood.kz/cakesbakes
+MK120,NAN Cakes&Bakes,Завтраки,МЕНЕМЕН С КОЛБАСОЙ,2690,,740гр,740,,,,,https://aktobefood.kz/cakesbakes
+MK121,NAN Cakes&Bakes,Завтраки,МЕНЕМЕН С СЫРОМ,2490,,730гр,730,,,,,https://aktobefood.kz/cakesbakes
+MK122,NAN Cakes&Bakes,Завтраки,МЕНЕМЕН С ЯЙЦОМ ПАШОТ,2490,,700гр,700,,,,,https://aktobefood.kz/cakesbakes
+MK123,NAN Cakes&Bakes,Завтраки,МЫХЛАМА С КОЛБАСОЙ И С СИМИТОМ,3490,,600гр,600,,,,,https://aktobefood.kz/cakesbakes
+MK124,NAN Cakes&Bakes,Завтраки,ОМЛЕТ С ГРИБАМИ,2490,,505гр,505,,,,,https://aktobefood.kz/cakesbakes
+MK125,NAN Cakes&Bakes,Завтраки,ОМЛЕТ С ПЕППЕРОНИ,2490,,530гр,530,,,,,https://aktobefood.kz/cakesbakes
+MK126,NAN Cakes&Bakes,Завтраки,ОМЛЕТ С СЫРОМ,2490,,496гр,496,,,,,https://aktobefood.kz/cakesbakes
+MK127,NAN Cakes&Bakes,Завтраки,ПАПИН ЗАВТРАК,4490,,410гр,410,,,,,https://aktobefood.kz/cakesbakes
+MK128,NAN Cakes&Bakes,Завтраки,СКАНДИНАВСКИЙ ЗАВТРАК,4990,,450гр,450,,,,,https://aktobefood.kz/cakesbakes
+MK129,NAN Cakes&Bakes,Завтраки,СПОРТ ОМЛЕТ,3490,,300гр,300,,,,,https://aktobefood.kz/cakesbakes
+MK130,NAN Cakes&Bakes,Завтраки,СРЕДИЗЕМНОМОРСКИЙ ОМЛЕТ,2990,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK131,NAN Cakes&Bakes,Завтраки,ТУРЕЦКИЙ ЗАВТРАК,6990,,770гр,770,,,,,https://aktobefood.kz/cakesbakes
+MK132,NAN Cakes&Bakes,Завтраки,ФИТ ЗАВТРАК,4490,,520гр,520,,,,,https://aktobefood.kz/cakesbakes
+MK133,NAN Cakes&Bakes,Завтраки,ЧИЛБЫР БОУЛ,2990,,300гр,300,,,,,https://aktobefood.kz/cakesbakes
+MK134,NAN Cakes&Bakes,Завтраки,ЯИЧНИЦА КАУРМА,4990,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK135,NAN Cakes&Bakes,Завтраки,ЯИЧНИЦА СКРЭМБЛ,1990,,350гр,350,,,,,https://aktobefood.kz/cakesbakes
+MK136,NAN Cakes&Bakes,Завтраки,ВАФЛИ ИЗ КАБАЧКОВ,2490,,300гр,300,,,,,https://aktobefood.kz/cakesbakes
+MK137,NAN Cakes&Bakes,Завтраки,АНГЛИЙСКИЙ ЗАВТРАК,4990,,550гр,550,,,,,https://aktobefood.kz/cakesbakes
+MK138,NAN Cakes&Bakes,Завтраки,АМЕРИКАНСКИЙ ЗАВТРАК,4990,,,,,,,,https://aktobefood.kz/cakesbakes
+MK139,NAN Cakes&Bakes,Завтраки,СТАМБУЛЬСКИЙ ЗАВТРАК,3490,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK140,NAN Cakes&Bakes,Завтраки,ИСПАНСКИЙ ОМЛЕТ С ГОВЯДИНОЙ,4990,,320гр,320,,,,говядина,https://aktobefood.kz/cakesbakes
+MK141,NAN Cakes&Bakes,Завтраки,ГРУЗИНСКИЙ ЗАВТРАК,2990,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK142,NAN Cakes&Bakes,Сладкие завтраки,ШОКОЛАДНЫЕ МИНИ КРУАССАНЫ С МОЛОКОМ,3790,,,,,,,,https://aktobefood.kz/cakesbakes
+MK143,NAN Cakes&Bakes,Сладкие завтраки,ДУБАЙСКИЕ ВАФЛИ,4990,,520гр,520,,,,,https://aktobefood.kz/cakesbakes
+MK144,NAN Cakes&Bakes,Сладкие завтраки,ДУБАЙСКИЙ КРУАССАН,5990,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK145,NAN Cakes&Bakes,Сладкие завтраки,ЗАВТРАК ДЛЯ ЗДОРОВЬЯ,3790,,400гр,400,,,,,https://aktobefood.kz/cakesbakes
+MK146,NAN Cakes&Bakes,Сладкие завтраки,КРУАССАН С ЯГОДАМИ,3590,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK147,NAN Cakes&Bakes,Сладкие завтраки,СЫРНИКИ КЛАССИК,3490,,280гр,280,,,,,https://aktobefood.kz/cakesbakes
+MK148,NAN Cakes&Bakes,Сладкие завтраки,ШОКОЛАДНЫЙ КРУАССАН,3590,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK149,NAN Cakes&Bakes,Сладкие завтраки,ШОКОЛАДНЫЙ ПАНКЕЙК,3790,,620гр,620,,,,,https://aktobefood.kz/cakesbakes
+MK150,NAN Cakes&Bakes,Сладкие завтраки,МОЛОЧНЫЕ МИНИ КРУАССАНЫ С ЛЕСНЫМИ ЯГОДАМИ,3790,,620гр,620,,,,,https://aktobefood.kz/cakesbakes
+MK151,NAN Cakes&Bakes,Сладкие завтраки,ПАНКЕЙК С ЯГОДНЫМ ДЖЕМОМ,3790,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK152,NAN Cakes&Bakes,Сладкие завтраки,МАКОВЫЕ СЫРНИКИ С КРЕМ-ЧИЗОМ,3490,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK153,NAN Cakes&Bakes,Сладкие завтраки,ШОКОЛАДНЫЕ СЫРНИКИ С МАНГО,3490,,280гр,280,,,,,https://aktobefood.kz/cakesbakes
+MK154,NAN Cakes&Bakes,Боул брекфест,АСАИ БОУЛ,3690,,380гр,380,,,,,https://aktobefood.kz/cakesbakes
+MK155,NAN Cakes&Bakes,Боул брекфест,ГРАНОЛА БОУЛ,3690,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK156,NAN Cakes&Bakes,Боул брекфест,КАША РИСОВАЯ,3490,,500гр,500,,,,,https://aktobefood.kz/cakesbakes
+MK157,NAN Cakes&Bakes,Боул брекфест,ОВСЯНКА С ГРАНОЛОЙ И С БАНАНОМ,3290,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK158,NAN Cakes&Bakes,Закуски,МЕЗЕ СЕТ,3290,,300гр,300,,,,,https://aktobefood.kz/cakesbakes
+MK159,NAN Cakes&Bakes,Закуски,ФИШ ЭНД ЧИПС,4490,,340гр,340,,,,,https://aktobefood.kz/cakesbakes
+MK160,NAN Cakes&Bakes,Закуски,ЧИКЕН ЭНД ЧИПС,3990,,420гр,420,,,,курица,https://aktobefood.kz/cakesbakes
+MK161,NAN Cakes&Bakes,Закуски,КОПОГЛУ МЕЗЕ,1990,,380,,,,,,https://aktobefood.kz/cakesbakes
+MK162,NAN Cakes&Bakes,Закуски,МЕЗЕ ХУМУС,1990,,220гр,220,,,,,https://aktobefood.kz/cakesbakes
+MK163,NAN Cakes&Bakes,Закуски,МЕЗЕ С ЯБЛОКОМ,1990,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK164,NAN Cakes&Bakes,Закуски,МЕЗЕ ЧЕРКЕЗ С КУРИЦЕЙ,1990,,280гр,280,,,,курица,https://aktobefood.kz/cakesbakes
+MK165,NAN Cakes&Bakes,Салаты,САЛАТ СО СТРАЧАТЕЛЛОЙ,4490,,280гр,280,,,,,https://aktobefood.kz/cakesbakes
+MK166,NAN Cakes&Bakes,Салаты,ТРОПИЧЕСКИЙ САЛАТ,4490,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK167,NAN Cakes&Bakes,Салаты,САЛАТ С ЛОСОСЕМ,4790,,290гр,290,,,,рыба,https://aktobefood.kz/cakesbakes
+MK168,NAN Cakes&Bakes,Салаты,САЛАТ БАКЛАЖАН,4290,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK169,NAN Cakes&Bakes,Салаты,САЛАТ КРИСПИ ЧИКЕН,4490,,580гр,580,,,,курица,https://aktobefood.kz/cakesbakes
+MK170,NAN Cakes&Bakes,Салаты,САЛАТ ИЗ ТОМАТОВ С СУМАХОМ,2990,,250гр,250,,,,,https://aktobefood.kz/cakesbakes
+MK171,NAN Cakes&Bakes,Салаты,САЛАТ ЦЕЗАРЬ С КУРИЦЕЙ,4490,,320гр,320,,,,курица,https://aktobefood.kz/cakesbakes
+MK172,NAN Cakes&Bakes,Супы,СУП ЧЕЧЕВИЧНЫЙ,1990,,380гр,380,,,,,https://aktobefood.kz/cakesbakes
+MK173,NAN Cakes&Bakes,Супы,РАМЕН С ГОВЯДИНОЙ,5990,,630гр,630,,,,говядина,https://aktobefood.kz/cakesbakes
+MK174,NAN Cakes&Bakes,Супы,ГУЛЯШ,2490,,400гр,400,,,,,https://aktobefood.kz/cakesbakes
+MK175,NAN Cakes&Bakes,Супы,ГЕРДАН СУП,2490,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK176,NAN Cakes&Bakes,Супы,СУП КУРИНЫЙ С ЛАПШОЙ,1990,,380гр,380,,,,курица,https://aktobefood.kz/cakesbakes
+MK177,NAN Cakes&Bakes,Супы,ГРИБНОЙ СУП,1990,,,,,,,,https://aktobefood.kz/cakesbakes
+MK178,NAN Cakes&Bakes,Боулы,БОУЛ С СЕМГОЙ В ТЕРИЯКИ,6990,,620гр,620,,,,рыба,https://aktobefood.kz/cakesbakes
+MK179,NAN Cakes&Bakes,Боулы,БОУЛ С ХРУСТЯЩЕЙ КУРИЦЕЙ,3990,,620гр,620,,,,курица,https://aktobefood.kz/cakesbakes
+MK180,NAN Cakes&Bakes,Боулы,АМЕРИКАН БОУЛ,3990,,620гр,620,,,,,https://aktobefood.kz/cakesbakes
+MK181,NAN Cakes&Bakes,Боулы,БОУЛ СВИТ ЧИЛИ С КУРИЦЕЙ,3990,,620гр,620,,,да,курица,https://aktobefood.kz/cakesbakes
+MK182,NAN Cakes&Bakes,Пиццеты,ПИЦЦЕТА С ГРУШЕЙ,4990,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK183,NAN Cakes&Bakes,Пиццеты,ПИЦЦЕТА 5 СЫРОВ,4990,,520гр,520,,,,,https://aktobefood.kz/cakesbakes
+MK184,NAN Cakes&Bakes,Пиццеты,ПИЦЦЕТА КАБУРГА,6990,,540гр,540,,,,,https://aktobefood.kz/cakesbakes
+MK185,NAN Cakes&Bakes,Пиццеты,ПИЦЦЕТА МАРГАРИТА,4990,,520гр,520,,,,,https://aktobefood.kz/cakesbakes
+MK186,NAN Cakes&Bakes,Пиццеты,ПИЦЦЕТА ПЕППЕРОНИ,4990,,520гр,520,,,,,https://aktobefood.kz/cakesbakes
+MK187,NAN Cakes&Bakes,Пиццеты,ПИЦЦЕТА РОБЕСПЬЕР,6990,,540гр,540,,,,,https://aktobefood.kz/cakesbakes
+MK188,NAN Cakes&Bakes,Пиццеты,ПИЦЦА ЧИЗБУРГЕР,4990,,360гр,360,,,,,https://aktobefood.kz/cakesbakes
+MK189,NAN Cakes&Bakes,Пиццеты,ПИЦЦА ПЕПЕРОНИ,4990,,380,,,,,,https://aktobefood.kz/cakesbakes
+MK190,NAN Cakes&Bakes,Пиццеты,ПИЦЦА С КУРИЦЕЙ И ГРИБАМИ,4990,,360,,,,,курица,https://aktobefood.kz/cakesbakes
+MK191,NAN Cakes&Bakes,Паста и Азия,РАВИОЛЛИ,5990,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK192,NAN Cakes&Bakes,Паста и Азия,ЛАЗАНЬЯ,4990,,520гр,520,,,,,https://aktobefood.kz/cakesbakes
+MK193,NAN Cakes&Bakes,Паста и Азия,ФЕТУЧИНИ АЛЬФРЕДО,4990,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK194,NAN Cakes&Bakes,Паста и Азия,ФЕТУЧИНИ КЕФТЕ,5490,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK195,NAN Cakes&Bakes,Азия,ЖАРЕННЫЙ РИС С КУРИЦЕЙ,3990,,520гр,520,,,,курица,https://aktobefood.kz/cakesbakes
+MK196,NAN Cakes&Bakes,Азия,ЖАРЕННЫЙ РИС С ГОВЯДИНОЙ,4790,,580гр,580,,,,говядина,https://aktobefood.kz/cakesbakes
+MK197,NAN Cakes&Bakes,Азия,УДОН С КУРИЦЕЙ И С ОВОЩАМИ,3990,,600,,,,,курица,https://aktobefood.kz/cakesbakes
+MK198,NAN Cakes&Bakes,Азия,УДОН С ТЕЛЯТИНОЙ,4990,,520гр,520,,,,говядина,https://aktobefood.kz/cakesbakes
+MK199,NAN Cakes&Bakes,Бургеры и сэндвичи,СМЭШ БУРГЕР КЛАССИК,4990,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK200,NAN Cakes&Bakes,Бургеры и сэндвичи,СМЭШ БУРГЕР С ТОМАТОМ,4990,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK201,NAN Cakes&Bakes,Бургеры и сэндвичи,МОНСТР БУРГЕР,5690,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK202,NAN Cakes&Bakes,Бургеры и сэндвичи,НАН БУРГЕР,5690,,540гр,540,,,,,https://aktobefood.kz/cakesbakes
+MK203,NAN Cakes&Bakes,Бургеры и сэндвичи,КРИСПИ БУРГЕР С КУРИЦЕЙ,4990,,430гр,430,,,,курица,https://aktobefood.kz/cakesbakes
+MK204,NAN Cakes&Bakes,Бургеры и сэндвичи,ФИШБУРГЕР С СУДАКОМ,3990,,380гр,380,,,,рыба,https://aktobefood.kz/cakesbakes
+MK205,NAN Cakes&Bakes,Круассан сэндвич,MIX КРУАССАН,5990,,,,,,,,https://aktobefood.kz/cakesbakes
+MK206,NAN Cakes&Bakes,Круассан сэндвич,КРУАССАН ФРАНКФУРТ,3990,,460гр,460,,,,,https://aktobefood.kz/cakesbakes
+MK207,NAN Cakes&Bakes,Круассан сэндвич,КРУАССАН С ЛОСОСЕМ,4990,,380гр,380,,,,рыба,https://aktobefood.kz/cakesbakes
+MK208,NAN Cakes&Bakes,Круассан сэндвич,КРУАССАН БЕНЕДИКТ С АВОКАДО,3990,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK209,NAN Cakes&Bakes,Круассан сэндвич,БРИОШЬ-СЭНДВИЧ С ГОВЯДИНОЙ,3990,,360гр,360,,,,говядина,https://aktobefood.kz/cakesbakes
+MK210,NAN Cakes&Bakes,Круассан сэндвич,БРИОШЬ-СЭНДВИЧ С КУРИЦЕЙ,2990,,360гр,360,,,,курица,https://aktobefood.kz/cakesbakes
+MK211,NAN Cakes&Bakes,Круассан сэндвич,ДУРУМ С ГОВЯДИНОЙ,3990,,420гр,420,,,,говядина,https://aktobefood.kz/cakesbakes
+MK212,NAN Cakes&Bakes,Круассан сэндвич,ДУРУМ С КУРИЦЕЙ,3490,,420гр,420,,,,курица,https://aktobefood.kz/cakesbakes
+MK213,NAN Cakes&Bakes,Круассан сэндвич,СЭНДВИЧ ИЗ ВАФЛИ,4690,,480гр,480,,,,,https://aktobefood.kz/cakesbakes
+MK214,NAN Cakes&Bakes,Основные блюда,МЭРИ МИ ЧИКЕН,4490,,310гр,310,,,,курица,https://aktobefood.kz/cakesbakes
+MK215,NAN Cakes&Bakes,Основные блюда,НАН СТАЙЛ ЛЮЛЯ,5290,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK216,NAN Cakes&Bakes,Основные блюда,РЕД ДРЕЙСИНГ СОУС МИТБОЛ,4790,,380гр,380,,,,,https://aktobefood.kz/cakesbakes
+MK217,NAN Cakes&Bakes,Основные блюда,РОТОЛО ИЗ ЛОСОСЯ,6990,,380гр,380,,,,рыба,https://aktobefood.kz/cakesbakes
+MK218,NAN Cakes&Bakes,Основные блюда,СТЕЙК ИЗ СЕМГИ СО ШПИНАТОМ,6990,,360гр,360,,,,рыба,https://aktobefood.kz/cakesbakes
+MK219,NAN Cakes&Bakes,Основные блюда,ИСВЕЧ КОФТЕ,4990,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK220,NAN Cakes&Bakes,Основные блюда,КУРИНОЕ РОТОЛО,5990,,620гр,620,,,,курица,https://aktobefood.kz/cakesbakes
+MK221,NAN Cakes&Bakes,Основные блюда,КУРИНОЕ ФРИКАСЕ С ГРАТЕНОМ,4990,,460гр,460,,,,курица,https://aktobefood.kz/cakesbakes
+MK222,NAN Cakes&Bakes,Основные блюда,ВЕНСКИЙ ШНИЦЕЛЬ,4490,,340гр,340,,,,курица,https://aktobefood.kz/cakesbakes
+MK223,NAN Cakes&Bakes,Основные блюда,КУРИЦА ТОМ ЯМ,3990,,520гр,520,,,,курица,https://aktobefood.kz/cakesbakes
+MK224,NAN Cakes&Bakes,Основные блюда,КОРЕЙКА ЯГНЕНКА НА ГРИЛЕ,6990,,520гр,520,,,,баранина,https://aktobefood.kz/cakesbakes
+MK225,NAN Cakes&Bakes,Основные блюда,ШАШЛЫК ИЗ СЕМГИ,5990,,480гр,480,,,,рыба,https://aktobefood.kz/cakesbakes
+MK226,NAN Cakes&Bakes,Основные блюда,СЕМГА В СЛИВОЧНОМ СОУСЕ,5990,,310гр,310,,,,рыба,https://aktobefood.kz/cakesbakes
+MK227,NAN Cakes&Bakes,Основные блюда,ШАШЛЫЧКИ ИЗ КУРИЦЫ,3990,,480гр,480,,,,курица,https://aktobefood.kz/cakesbakes
+MK228,NAN Cakes&Bakes,Основные блюда,КРЕВЕТКИ КАТАИФ,3990,,240гр,240,,,,морепродукты,https://aktobefood.kz/cakesbakes
+MK229,NAN Cakes&Bakes,Основные блюда,ИНЧИК ИЗ ЯГНЕНКА,6990,,480гр,480,,,,баранина,https://aktobefood.kz/cakesbakes
+MK230,NAN Cakes&Bakes,Основные блюда,КЕФТЕ С МОЦАРЕЛЛОЙ,4990,,440гр,440,,,,,https://aktobefood.kz/cakesbakes
+MK231,NAN Cakes&Bakes,Основные блюда,ИСКАНДЕР КЕФТЕ,4290,,420гр,420,,,,,https://aktobefood.kz/cakesbakes
+MK232,NAN Cakes&Bakes,Детское меню,МИНИ-ПИЦЦЫ ДУО,3490,,360гр,360,,,,,https://aktobefood.kz/cakesbakes
+MK233,NAN Cakes&Bakes,Детское меню,МИНИ БУРГЕР,3990,,620,,,,,,https://aktobefood.kz/cakesbakes
+MK234,NAN Cakes&Bakes,Детское меню,МИШКИ БАРНИ,2990,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK235,NAN Cakes&Bakes,Детское меню,ДЕТСКИЕ КОТЛЕТЫ С ПЮРЕ,2790,,380гр,380,,,,,https://aktobefood.kz/cakesbakes
+MK236,NAN Cakes&Bakes,Детское меню,ЦЫПЛЯТА ТВИТИ,2990,,360гр,360,,,,курица,https://aktobefood.kz/cakesbakes
+MK237,NAN Cakes&Bakes,Детское меню,ДЕТСКИЙ МИНИ БУРГЕР,3590,,320гр,320,,,,,https://aktobefood.kz/cakesbakes
+MK238,NAN Cakes&Bakes,Выпечка и хлеб,КРУАССАН МИНДАЛЬНЫЙ,1390,,150гр,150,,,,,https://aktobefood.kz/cakesbakes
+MK239,NAN Cakes&Bakes,Выпечка и хлеб,УЛИТКА МАКОВАЯ,1490,,150гр,150,,,,,https://aktobefood.kz/cakesbakes
+MK240,NAN Cakes&Bakes,Выпечка и хлеб,БОРЕК С ФАРШОМ,990,,140гр,140,,,,,https://aktobefood.kz/cakesbakes
+MK241,NAN Cakes&Bakes,Выпечка и хлеб,СИМИТ,490,,160гр,160,,,,,https://aktobefood.kz/cakesbakes
+MK242,NAN Cakes&Bakes,Хлеб,НАЦИОНАЛЬНЫЙ АТА НАН,450,,400гр,400,,,,,https://aktobefood.kz/cakesbakes
+MK243,NAN Cakes&Bakes,Десерты,ПАХЛАВА ДЖАВИС САРМА,1590,,120гр,120,,,,,https://aktobefood.kz/cakesbakes
+MK244,NAN Cakes&Bakes,Десерты,ЧИЗКЕЙК ВАНИЛЬНЫЙ,2290,,185гр,185,,,,,https://aktobefood.kz/cakesbakes
+MK245,NAN Cakes&Bakes,Десерты,ЧИЗКЕЙК МАЛИНА,2490,,175гр,175,,,,,https://aktobefood.kz/cakesbakes
+MK246,NAN Cakes&Bakes,Десерты,ПАХЛАВА ФИСТАШКОВАЯ,1990,,135гр,135,,,,,https://aktobefood.kz/cakesbakes
+MK247,NAN Cakes&Bakes,Десерты,ФИСТАШКА РУЛЕТ,3490,,287гр,287,,,,,https://aktobefood.kz/cakesbakes
+MK248,NAN Cakes&Bakes,Десерты,МАЛИНА МАКАРУНС,2790,,250гр,250,,,,,https://aktobefood.kz/cakesbakes
+MK249,NAN Cakes&Bakes,Десерты,МАЛАГА,3290,,310гр,310,,,,,https://aktobefood.kz/cakesbakes
+MK250,NAN Cakes&Bakes,Десерты,ЯГОДНЫЙ РАЙ,2790,,215гр,215,,,,,https://aktobefood.kz/cakesbakes
+MK251,NAN Cakes&Bakes,Холодные напитки,ЛИМОНАД МЯТНО-ЯБЛОЧНЫЙ,2690,,1литр,,1000,,,,https://aktobefood.kz/cakesbakes
+MK252,NAN Cakes&Bakes,Холодные напитки,ЛИМОНАД МАНГО МАРАКУЙЯ,2690,,1литр,,1000,,,,https://aktobefood.kz/cakesbakes
+MK253,NAN Cakes&Bakes,Холодные напитки,ЛИМОНАД ПУНШ ЯГОДНЫЙ,2690,,1литр,,1000,,,,https://aktobefood.kz/cakesbakes
+MK254,NAN Cakes&Bakes,Холодные напитки,ЛИМОНАД МОХИТО,2690,,1литр,,1000,,,,https://aktobefood.kz/cakesbakes
+MK255,NAN Cakes&Bakes,Холодные напитки,ЛИМОНАД ТРОПИЧЕСКИЙ,2690,,1литр,,1000,,,,https://aktobefood.kz/cakesbakes
+MK256,NAN Cakes&Bakes,Холодные напитки,ЛИМОНАД ЮДЗУ,2690,,1литр,,1000,,,,https://aktobefood.kz/cakesbakes
+MK257,NAN Cakes&Bakes,Холодные напитки,СОК ПИКО В АССОРТИМЕНТЕ,1990,,1литр,,1000,,,,https://aktobefood.kz/cakesbakes
+MK258,NAN Cakes&Bakes,Комбо,Комбо на одного,5990,7970,,,,"чечевичный суп, венский шницель, айс ти гранат",,курица,https://aktobefood.kz/cakesbakes
+MK259,NAN Cakes&Bakes,Комбо,Комбо с дурумом,4990,6970,,,,"суп лапша куриная, дурум с курицей, айс ти ягодный",,курица,https://aktobefood.kz/cakesbakes
+MK260,NAN Cakes&Bakes,Комбо,Комбо на компанию,12990,18740,,,,"суп лапша куриная, суп чечевичный, салат Цезарь с курицей, удон с курицей ×2, морс 1 л",,курица,https://aktobefood.kz/cakesbakes
+MK261,AFSONA,Закуски,Мясное ассорти,7990,,,,,,,,https://aktobefood.kz/afsona
+MK262,AFSONA,Закуски,Овощное ассорти,2990,,,,,,,,https://aktobefood.kz/afsona
+MK263,AFSONA,Закуски,Соленья ассорти,3590,,,,,,,,https://aktobefood.kz/afsona
+MK264,AFSONA,Салаты,Салат «Чиройлик»,2390,,300гр,300,,,,,https://aktobefood.kz/afsona
+MK265,AFSONA,Салаты,Салат «Сарбон»,2290,,380гр,380,,,,,https://aktobefood.kz/afsona
+MK266,AFSONA,Салаты,Салат со свеклой,2490,,280гр,280,,,,,https://aktobefood.kz/afsona
+MK267,AFSONA,Салаты,Салат «Гузаль»,4590,,300гр,300,,,,,https://aktobefood.kz/afsona
+MK268,AFSONA,Салаты,Салат «Султан»,2990,,250гр,250,,,,,https://aktobefood.kz/afsona
+MK269,AFSONA,Салаты,Салат «Смак»,2490,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK270,AFSONA,Салаты,Салат «Санат»,1890,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK271,AFSONA,Салаты,Салат «Греческий»,2990,,260гр,260,,,,,https://aktobefood.kz/afsona
+MK272,AFSONA,Салаты,Салат «Восток»,2590,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK273,AFSONA,Салаты,Салат «Цезарь»,3290,,280гр,280,,,,,https://aktobefood.kz/afsona
+MK274,AFSONA,Салаты,Салат «Ачичук»,1990,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK275,AFSONA,Супы,Шурпа со стручковой фасолью,2490,,450гр,450,,,,,https://aktobefood.kz/afsona
+MK276,AFSONA,Супы,Кеспе из конины,2690,,400гр,400,,,,конина,https://aktobefood.kz/afsona
+MK277,AFSONA,Супы,Мастава с жугерек,2590,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK278,AFSONA,Супы,Мошава,2390,,450гр,450,,,,,https://aktobefood.kz/afsona
+MK279,AFSONA,Супы,Лагман по-узбекски,2990,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK280,AFSONA,Супы,Шурпа по-узбекски,3990,,450гр,450,,,,,https://aktobefood.kz/afsona
+MK281,AFSONA,Супы,Нарын,3290,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK282,AFSONA,Супы,Чучвара шурпа,2090,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK283,AFSONA,Супы,Угра ош,1590,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK284,AFSONA,Супы,Чечевичный суп,1890,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK285,AFSONA,Супы,Балык шурпа,3890,,400гр,400,,,,рыба,https://aktobefood.kz/afsona
+MK286,AFSONA,Горячие блюда,Сутли товук,3690,,300гр,300,,,,,https://aktobefood.kz/afsona
+MK287,AFSONA,Горячие блюда,Сазан «Гулистан»,5990,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK288,AFSONA,Горячие блюда,Казан кебаб из говядины,4390,,230гр,230,,,,говядина,https://aktobefood.kz/afsona
+MK289,AFSONA,Горячие блюда,Казан кебаб по-узбекски,4990,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK290,AFSONA,Горячие блюда,Говядина фри с овощами,3990,,400гр,400,,,,говядина,https://aktobefood.kz/afsona
+MK291,AFSONA,Горячие блюда,Острая курица с арахисом,4290,,410гр,410,,,да,курица,https://aktobefood.kz/afsona
+MK292,AFSONA,Горячие блюда,Мясные шарики с рисом,3490,,450гр,450,,,,,https://aktobefood.kz/afsona
+MK293,AFSONA,Горячие блюда,Манты «Афсона»,2990,,350гр,350,,,,,https://aktobefood.kz/afsona
+MK294,AFSONA,Горячие блюда,Карын сай,3790,,360гр,360,,,,,https://aktobefood.kz/afsona
+MK295,AFSONA,Горячие блюда,Каурма чучвара,1990,,160гр,160,,,,,https://aktobefood.kz/afsona
+MK296,AFSONA,Горячие блюда,Манты каурма с мясом,2690,,350гр,350,,,,,https://aktobefood.kz/afsona
+MK297,AFSONA,Горячие блюда,Манты с мясом,2490,,350гр,350,,,,,https://aktobefood.kz/afsona
+MK298,AFSONA,Горячие блюда,Манты с тыквой,1890,,350гр,350,,,,,https://aktobefood.kz/afsona
+MK299,AFSONA,Горячие блюда,Манты микс,2490,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK300,AFSONA,Горячие блюда,Бешбармак из конины,4990,,470гр,470,,,,конина,https://aktobefood.kz/afsona
+MK301,AFSONA,Горячие блюда,Плов праздничный,3890,,370гр,370,,,,,https://aktobefood.kz/afsona
+MK302,AFSONA,Горячие блюда,Плов чайханский,3390,,370гр,370,,,,,https://aktobefood.kz/afsona
+MK303,AFSONA,Горячие блюда,Долма,2890,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK304,AFSONA,Горячие блюда,Курица на огне с рисом,3490,,340гр,340,,,,курица,https://aktobefood.kz/afsona
+MK305,AFSONA,Горячие блюда,Сатлама,3990,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK306,AFSONA,Горячие блюда,Куырдак «Афсона»,4290,,460гр,460,,,,,https://aktobefood.kz/afsona
+MK307,AFSONA,Лагманы,Лагман сомян,4290,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK308,AFSONA,Лагманы,Лагман суйру,3990,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK309,AFSONA,Лагманы,Лагман гуйру,3990,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK310,AFSONA,Лагманы,Лагман каурма,3690,,400гр,400,,,,,https://aktobefood.kz/afsona
+MK311,AFSONA,Мангал,Шашлык по-намангански,3090,,220гр,220,,,,,https://aktobefood.kz/afsona
+MK312,AFSONA,Мангал,Шашлык аччик кебаб,3890,,350гр,350,,,,,https://aktobefood.kz/afsona
+MK313,AFSONA,Мангал,Стейк из семги,8990,,180гр,180,,,,рыба,https://aktobefood.kz/afsona
+MK314,AFSONA,Мангал,Люля кебаб из курицы,2890,,250гр,250,,,,курица,https://aktobefood.kz/afsona
+MK315,AFSONA,Мангал,Люля кебаб из баранины,3990,,200гр,200,,,,баранина,https://aktobefood.kz/afsona
+MK316,AFSONA,Мангал,Шашлык из корейки баранины,4490,,250гр,250,,,,баранина,https://aktobefood.kz/afsona
+MK317,AFSONA,Мангал,Рулет кебаб из говядины,4690,,250гр,250,,,,говядина,https://aktobefood.kz/afsona
+MK318,AFSONA,Мангал,Шашлык из баранины,5190,,200гр,200,,,,баранина,https://aktobefood.kz/afsona
+MK319,AFSONA,Мангал,Шашлык из курицы,2990,,250гр,250,,,,курица,https://aktobefood.kz/afsona
+MK320,AFSONA,Пицца/бургеры,Чикен бургер,2390,,360гр,360,,,,курица,https://aktobefood.kz/afsona
+MK321,AFSONA,Пицца/бургеры,Гамбургер,3390,,260гр,260,,,,,https://aktobefood.kz/afsona
+MK322,AFSONA,Пицца/бургеры,Чизбургер с сырном соусе,3390,,250гр,250,,,,,https://aktobefood.kz/afsona
+MK323,AFSONA,Пицца/бургеры,Пицца «Маргарита»,3790,,390гр,390,,,,,https://aktobefood.kz/afsona
+MK324,AFSONA,Пицца/бургеры,Пицца пепперони,3990,,410гр,410,,,,,https://aktobefood.kz/afsona
+MK325,AFSONA,Блюда на компанию,Мангал ассорти,18990,,1500гр,1500,,,,,https://aktobefood.kz/afsona
+MK326,AFSONA,Блюда на компанию,Хан-плов,35990,,2650гр,2650,,,,,https://aktobefood.kz/afsona
+MK327,AFSONA,Блюда на компанию,Бешбармак на 4х,19990,,2600гр,2600,,,,,https://aktobefood.kz/afsona
+MK328,AFSONA,Блюда на компанию,Дапанджи «Афсона»,18990,,3000гр,3000,,,,,https://aktobefood.kz/afsona
+MK329,AFSONA,Блюда на компанию,Мангал сет «Ташкент»,33990,,2600гр,2600,,,,,https://aktobefood.kz/afsona
+MK330,AFSONA,Блюда на компанию,Мангал сет «Тамерлан»,22490,,1250гр,1250,,,,,https://aktobefood.kz/afsona
+MK331,AFSONA,Блюда на компанию,Мангал сет «Учкудук»,12990,,700гр,700,,,,,https://aktobefood.kz/afsona
+MK332,AFSONA,Выпечка,Чебуреки в ассортименте,1790,,120гр,120,,,,,https://aktobefood.kz/afsona
+MK333,AFSONA,Выпечка,Самса с тыквой,1290,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK334,AFSONA,Выпечка,Нан-дастархан,1790,,600гр,600,,,,,https://aktobefood.kz/afsona
+MK335,AFSONA,Выпечка,Самса курицей и сыром,1990,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK336,AFSONA,Выпечка,Гуштли-нон,2590,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK337,AFSONA,Выпечка,Баурсаки,790,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK338,AFSONA,Выпечка,Узбекская лепешка,490,,150гр,150,,,,,https://aktobefood.kz/afsona
+MK339,AFSONA,Выпечка,Самса ассорти,3390,,450гр,450,,,,,https://aktobefood.kz/afsona
+MK340,AFSONA,Выпечка,Самса с мясом,2290,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK341,AFSONA,Выпечка,Хачапури по-аджарски,2690,,350гр,350,,,,,https://aktobefood.kz/afsona
+MK342,AFSONA,Выпечка,Чебурек с мясным фаршем,1990,,120гр,120,,,,,https://aktobefood.kz/afsona
+MK343,AFSONA,Гарниры,Шампиньоны на углях,1890,,180гр,180,,,,,https://aktobefood.kz/afsona
+MK344,AFSONA,Гарниры,Рис,890,,150гр,150,,,,,https://aktobefood.kz/afsona
+MK345,AFSONA,Гарниры,Овощи на мангале,2590,,300гр,300,,,,,https://aktobefood.kz/afsona
+MK346,AFSONA,Гарниры,Картофель фри,1390,,150гр,150,,,,,https://aktobefood.kz/afsona
+MK347,AFSONA,Гарниры,Картофельные дольки,1090,,150гр,150,,,,,https://aktobefood.kz/afsona
+MK348,AFSONA,Хлеб,Багет деревенский,790,,360гр,360,,,,,https://aktobefood.kz/afsona
+MK349,AFSONA,Десерты,Пирожное бисквитно-ягодный,2290,,600гр,600,,,,,https://aktobefood.kz/afsona
+MK350,AFSONA,Десерты,Пирожное «Наполеон»,2290,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK351,AFSONA,Десерты,Пирожное «Медовик»,1790,,220гр,220,,,,,https://aktobefood.kz/afsona
+MK352,AFSONA,Десерты,Чизкейк «Актобе»,1890,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK353,AFSONA,Десерты,Маленькая плитка с орехами,490,,30гр,30,,,,,https://aktobefood.kz/afsona
+MK354,AFSONA,Десерты,Дубайский шоколад в капсуле,3590,,120гр,120,,,,,https://aktobefood.kz/afsona
+MK355,AFSONA,Десерты,Дубайский шоколад,5990,,200гр,200,,,,,https://aktobefood.kz/afsona
+MK356,AFSONA,Десерты,Жент «Афсона»,4990,,260гр (маленькая коробка 20шт),260,,,,,https://aktobefood.kz/afsona
+MK357,AFSONA,Десерты,Жент «Афсона»,6990,,400гр (большая коробка 32 шт),400,,,,,https://aktobefood.kz/afsona
+MK358,AFSONA,Пахлава,Пахлава фисташковая,1690,,100гр,100,,,,,https://aktobefood.kz/afsona
+MK359,AFSONA,Пахлава,Пахлава фисташковая,3790,,500гр,500,,,,,https://aktobefood.kz/afsona
+MK360,AFSONA,Пахлава,Пахлава грецкий орех,1590,,100гр,100,,,,,https://aktobefood.kz/afsona
+MK361,AFSONA,Пахлава,Пахлава грецкий орех,3390,,500гр,500,,,,,https://aktobefood.kz/afsona
+MK362,AFSONA,Пахлава,Пахлава шобиет,1590,,100гр,100,,,,,https://aktobefood.kz/afsona
+MK363,AFSONA,Пахлава,Пахлава шобиет,3290,,500гр,500,,,,,https://aktobefood.kz/afsona
+MK364,AFSONA,Пахлава,Пахлава ассорти,3290,,300гр,300,,,,,https://aktobefood.kz/afsona
+MK365,AFSONA,Сладости к чаю,Сладости к чаю по-казахски,4290,,350гр,350,,,,,https://aktobefood.kz/afsona
+MK366,AFSONA,Сладости к чаю,Ассорти из орехов и сухофруктов,4290,,260гр,260,,,,,https://aktobefood.kz/afsona
+MK367,AFSONA,Сладости к чаю,Восточные сладости,3290,,280гр,280,,,,,https://aktobefood.kz/afsona
+MK368,AFSONA,Детское меню,Балиш-малыш с курицей,3390,,330гр,330,,,,курица,https://aktobefood.kz/afsona
+MK369,AFSONA,Детское меню,Киндер люля из курицы,2490,,210гр,210,,,,курица,https://aktobefood.kz/afsona
+MK370,AFSONA,Детское меню,Супчик куриный с фрикадельками,1290,,250гр,250,,,,курица,https://aktobefood.kz/afsona
+MK371,AFSONA,Детское меню,Пюре с куриными котлетами,2290,,250гр,250,,,,курица,https://aktobefood.kz/afsona
+MK372,AFSONA,Детское меню,Детский чикен бургер,2290,,200гр,200,,,,курица,https://aktobefood.kz/afsona
+MK373,AFSONA,Холодные напитки,Лимонад мохито,2750,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK374,AFSONA,Холодные напитки,Лимонад манго-маракуйя,2790,,1литр,,1000,,,,https://aktobefood.kz/afsona
+MK375,AFSONA,Холодные напитки,Лимонад смородина-яблоко,2790,,1литр,,1000,,,,https://aktobefood.kz/afsona
+MK376,AFSONA,Холодные напитки,Лимонад смородина-яблоко,2790,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK377,AFSONA,Холодные напитки,Лимонад гранат-яблоко,2790,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK378,AFSONA,Холодные напитки,Лимонад виноград-алоэ,2790,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK379,AFSONA,Холодные напитки,Лимонад киви-яблоко,2790,,1литр,,1000,,,,https://aktobefood.kz/afsona
+MK380,AFSONA,Холодные напитки,Бонаква б/г,690,,500мл,,500,,,,https://aktobefood.kz/afsona
+MK381,AFSONA,Холодные напитки,Бонаква с/г,690,,500мл,,500,,,,https://aktobefood.kz/afsona
+MK382,AFSONA,Холодные напитки,Кока-Кола,990,,250мл,,250,,,,https://aktobefood.kz/afsona
+MK383,AFSONA,Холодные напитки,"Фанта 0,25",990,,250мл,,250,,,,https://aktobefood.kz/afsona
+MK384,AFSONA,Холодные напитки,Спрайт,990,,250гр,250,,,,,https://aktobefood.kz/afsona
+MK385,AFSONA,Холодные напитки,Боржоми,1890,,500мл,,500,,,,https://aktobefood.kz/afsona
+MK386,AFSONA,Холодные напитки,Сок апельсин,1890,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK387,AFSONA,Холодные напитки,Сок яблоко,1890,,1литр,,1000,,,,https://aktobefood.kz/afsona
+MK388,AFSONA,Холодные напитки,Сок персик,1890,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK389,AFSONA,Холодные напитки,Сок вишня,1890,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK390,AFSONA,Холодные напитки,Сок ананас,1890,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK391,AFSONA,Холодные напитки,Компот из сухофруктов,1090,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK392,AFSONA,Холодные напитки,Компот ягодный,1590,,1литр,,1000,,,,https://aktobefood.kz/afsona
+MK393,AFSONA,Холодные напитки,Морс черносмородиновый,2690,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK394,AFSONA,Холодные напитки,Морс клюквенный,2690,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK395,AFSONA,Холодные напитки,Мохито классический,1690,,450мл,,450,,,,https://aktobefood.kz/afsona
+MK396,AFSONA,Холодные напитки,Мохито киви-маракуйя,1690,,450мл,,450,,,,https://aktobefood.kz/afsona
+MK397,AFSONA,Холодные напитки,Мохито ягодный,1690,,450мл,,450,,,,https://aktobefood.kz/afsona
+MK398,AFSONA,Холодные напитки,Айс-ти персик-манго,1090,,500мл,,500,,,,https://aktobefood.kz/afsona
+MK399,AFSONA,Холодные напитки,Айс-ти ягодный,1090,,500мл,,500,,,,https://aktobefood.kz/afsona
+MK400,AFSONA,Холодные напитки,Айс-ти ташкентский,1090,,500мл,,500,,,,https://aktobefood.kz/afsona
+MK401,AFSONA,Кисломолочные напитки,Айран узбекский,2290,,1литр,,1000,,,,https://aktobefood.kz/afsona
+MK402,AFSONA,Кисломолочные напитки,Айран турецкий,1890,,1 литр,,1000,,,,https://aktobefood.kz/afsona
+MK403,AFSONA,Комбо,Комбо на одного,4590,6960,,,,"чайханский плов, салат ачичук, лепёшка узбекская, компот из сухофруктов 1 л",,,https://aktobefood.kz/afsona
+MK404,AFSONA,Комбо,Шашлык на двоих,7590,10840,,,,"шашлык люля из курицы, шашлык из курицы, картофель фри, салат Восток, лепёшка ×2",,курица,https://aktobefood.kz/afsona
+MK405,AFSONA,Комбо,Комбо на компанию от 4 человек,13990,21600,,,,"сомян лагман ×2, манты Афсона ×2, салат Восток, салат Санат, бауырсак ×2, лепёшка ×2",,,https://aktobefood.kz/afsona
+MK406,Afsona Family,Завтраки,Завтрак драники с лососем,3490,,260гр,260,,,,рыба,https://aktobefood.kz/afsonafamily
+MK407,Afsona Family,Завтраки,Завтрак «Номад»,3990,,470гр,470,,,,,https://aktobefood.kz/afsonafamily
+MK408,Afsona Family,Завтраки,Омлет классический,1990,,370\40гр,410,,,,,https://aktobefood.kz/afsonafamily
+MK409,Afsona Family,Завтраки,Омлет с грибным соусом,2290,,260\40гр,300,,,,,https://aktobefood.kz/afsonafamily
+MK410,Afsona Family,Завтраки,Омлет с сыром,2290,,370гр,370,,,,,https://aktobefood.kz/afsonafamily
+MK411,Afsona Family,Завтраки,Прованс,2990,,220\80гр,300,,,,,https://aktobefood.kz/afsonafamily
+MK412,Afsona Family,Завтраки,Завтрак «Карши»,2990,,260\120\30гр,410,,,,,https://aktobefood.kz/afsonafamily
+MK413,Afsona Family,Завтраки,Завтрак «Чирчик»,2990,,260\120\30,,,,,,https://aktobefood.kz/afsonafamily
+MK414,Afsona Family,Завтраки,Завтрак «Фитнес»,3290,,380\100\30гр,510,,,,,https://aktobefood.kz/afsonafamily
+MK415,Afsona Family,Завтраки,Рисовая каша,1490,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK416,Afsona Family,Завтраки,Овсяная каша,1590,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK417,Afsona Family,Завтраки,Мини сырники,3490,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK418,Afsona Family,Завтраки,Вафли с шоколадным соусом,2690,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK419,Afsona Family,Завтраки,Сырники,2990,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK420,Afsona Family,Закуски,Кесадилья с курицей,3190,,330гр,330,,,,курица,https://aktobefood.kz/afsonafamily
+MK421,Afsona Family,Закуски,Фэмили ролл,3190,,320гр,320,,,,,https://aktobefood.kz/afsonafamily
+MK422,Afsona Family,Закуски,Закуска чикен барбекю,3490,,380гр,380,,,,курица,https://aktobefood.kz/afsonafamily
+MK423,Afsona Family,Закуски,Криспи чикен бургер,3190,,260гр,260,,,,курица,https://aktobefood.kz/afsonafamily
+MK424,Afsona Family,Закуски,МИКС БУРГЕР,3190,,260\120\30гр,410,,,,,https://aktobefood.kz/afsonafamily
+MK425,Afsona Family,Закуски,КЛАБ СЭНДВИЧ,2790,,280гр,280,,,,,https://aktobefood.kz/afsonafamily
+MK426,Afsona Family,Закуски,Чизбургер,3790,,260гр,260,,,,,https://aktobefood.kz/afsonafamily
+MK427,Afsona Family,Салаты,Салат «Греческий»,4590,,460гр,460,,,,,https://aktobefood.kz/afsonafamily
+MK428,Afsona Family,Салаты,Салат «Ачичук»,1290,,150гр,150,,,,,https://aktobefood.kz/afsonafamily
+MK429,Afsona Family,Салаты,Салат со свеклой и апельсином,2490,,280гр,280,,,,,https://aktobefood.kz/afsonafamily
+MK430,Afsona Family,Салаты,Салат «Цезарь»,3790,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK431,Afsona Family,Салаты,Салат с баклажаном и ростбифом,3490,,200гр,200,,,,,https://aktobefood.kz/afsonafamily
+MK432,Afsona Family,Салаты,Салат из свеклы,2790,,300гр,300,,,,,https://aktobefood.kz/afsonafamily
+MK433,Afsona Family,Салаты,Салат с хрустящей курицей,2790,,200гр,200,,,,курица,https://aktobefood.kz/afsonafamily
+MK434,Afsona Family,Салаты,Зеленый салат с лососем,3690,,300гр,300,,,,рыба,https://aktobefood.kz/afsonafamily
+MK435,Afsona Family,Супы,Уха по-фински,3990,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK436,Afsona Family,Супы,Шорпа узбекская,3990,,450гр,450,,,,,https://aktobefood.kz/afsonafamily
+MK437,Afsona Family,Супы,Куриный суп,1990,,400гр,400,,,,курица,https://aktobefood.kz/afsonafamily
+MK438,Afsona Family,Супы,Крем суп из чечевицы,1590,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK439,Afsona Family,Супы,Борщ,2490,,450гр,450,,,,,https://aktobefood.kz/afsonafamily
+MK440,Afsona Family,Супы,Чучвара,1990,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK441,Afsona Family,Супы,Том ям,4990,,400\100гр,500,,,,,https://aktobefood.kz/afsonafamily
+MK442,Afsona Family,Супы,Кеспе из конины,2990,,450гр,450,,,,конина,https://aktobefood.kz/afsonafamily
+MK443,Afsona Family,Супы,Рамен со шницелем,5990,,550гр,550,,,,курица,https://aktobefood.kz/afsonafamily
+MK444,Afsona Family,Горячие блюда,Оджахури с курицей,3290,,350гр,350,,,,курица,https://aktobefood.kz/afsonafamily
+MK445,Afsona Family,Горячие блюда,Плов,3590,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK446,Afsona Family,Горячие блюда,Куырдак,5990,,330гр,330,,,,,https://aktobefood.kz/afsonafamily
+MK447,Afsona Family,Горячие блюда,Бешбармак 1 персона,5690,,600гр,600,,,,,https://aktobefood.kz/afsonafamily
+MK448,Afsona Family,Горячие блюда,Чикен гриль,4990,,750гр,750,,,,курица,https://aktobefood.kz/afsonafamily
+MK449,Afsona Family,Горячие блюда,ТЕЛЯТИНА В СЛИВОЧНОМ СОУСЕ,5290,,400гр,400,,,,говядина,https://aktobefood.kz/afsonafamily
+MK450,Afsona Family,Горячие блюда,Оджахури с говядиной,5990,,350гр,350,,,,говядина,https://aktobefood.kz/afsonafamily
+MK451,Afsona Family,Горячие блюда,ТИБЯН ДЖИ,4390,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK452,Afsona Family,Горячие блюда,Спагетти болоньезе,3490,,300гр,300,,,,,https://aktobefood.kz/afsonafamily
+MK453,Afsona Family,Горячие блюда,Фетучини «Альфредо»,3990,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK454,Afsona Family,Горячие блюда,Лагман сомян,3990,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK455,Afsona Family,Горячие блюда,Лагман гуйру,3990,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK456,Afsona Family,Горячие блюда,Лагман суйру,3990,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK457,Afsona Family,Горячие блюда,Бешбармак на 2 персоны,16990,,1500гр,1500,,,,,https://aktobefood.kz/afsonafamily
+MK458,Afsona Family,Горячие блюда,ТИБЯН РУ,4690,,,,,,,,https://aktobefood.kz/afsonafamily
+MK459,Afsona Family,Горячие блюда,ТОВУК САЙ,3990,,600гр,600,,,,,https://aktobefood.kz/afsonafamily
+MK460,Afsona Family,Горячие блюда,ШНИЦЕЛЬ С ДОЛЬКАМИ,3290,,430гр,430,,,,курица,https://aktobefood.kz/afsonafamily
+MK461,Afsona Family,Горячие блюда,БЕШБАРМАК ПО-КИРГИЗСКИ,4990,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK462,Afsona Family,Горячие блюда,НАРЫН УЗБЕКСКИЙ,3190,,400гр,400,,,,,https://aktobefood.kz/afsonafamily
+MK463,Afsona Family,Тесто,Кавказское чуду с зеленью,1590,,100\50гр,150,,,,,https://aktobefood.kz/afsonafamily
+MK464,Afsona Family,Тесто,Кавказское чуду с мясом,1690,,100\50гр,150,,,,,https://aktobefood.kz/afsonafamily
+MK465,Afsona Family,Тесто,Кавказское чуду с сыром,1590,,100\50гр,150,,,,,https://aktobefood.kz/afsonafamily
+MK466,Afsona Family,Тесто,Жаренные манты,2490,,250гр,250,,,,,https://aktobefood.kz/afsonafamily
+MK467,Afsona Family,Тесто,Манты с мясом,2790,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK468,Afsona Family,Тесто,ГУЛЬХАНУМ,2590,,700гр,700,,,,,https://aktobefood.kz/afsonafamily
+MK469,Afsona Family,Тесто,Самса с курицей и сыром,1390,,200\50гр,250,,,,курица,https://aktobefood.kz/afsonafamily
+MK470,Afsona Family,Тесто,САМСА С МЯСОМ,1590,,200\50гр,250,,,,,https://aktobefood.kz/afsonafamily
+MK471,Afsona Family,Мангал,Шашлык из говяжих рулетиков,4990,,200гр,200,,,,говядина,https://aktobefood.kz/afsonafamily
+MK472,Afsona Family,Мангал,Шашлык из говядины,4990,,200гр,200,,,,говядина,https://aktobefood.kz/afsonafamily
+MK473,Afsona Family,Мангал,Шашлык из куриного бедра,3490,,200гр,200,,,,курица,https://aktobefood.kz/afsonafamily
+MK474,Afsona Family,Мангал,Шашлык из баранины,4990,,200гр,200,,,,баранина,https://aktobefood.kz/afsonafamily
+MK475,Afsona Family,Мангал,Шашлык из куриных крылышек,3690,,400гр,400,,,,курица,https://aktobefood.kz/afsonafamily
+MK476,Afsona Family,Мангал,Люля кебаб из курицы,2990,,200гр,200,,,,курица,https://aktobefood.kz/afsonafamily
+MK477,Afsona Family,Мангал,Люля кебаб из баранины,4490,,200гр,200,,,,баранина,https://aktobefood.kz/afsonafamily
+MK478,Afsona Family,Мангал,Уч панжа из говядины,5990,,350гр,350,,,,говядина,https://aktobefood.kz/afsonafamily
+MK479,Afsona Family,Японская кухня,Поцелуй гейши,3990,,260гр,260,,,,,https://aktobefood.kz/afsonafamily
+MK480,Afsona Family,Японская кухня,Ролл «Вулкан»,3190,,270гр,270,,,,,https://aktobefood.kz/afsonafamily
+MK481,Afsona Family,Японская кухня,Америка,3990,,250гр,250,,,,,https://aktobefood.kz/afsonafamily
+MK482,Afsona Family,Японская кухня,Филадельфия,4590,,290гр,290,,,,,https://aktobefood.kz/afsonafamily
+MK483,Afsona Family,Японская кухня,АЛЯСКА,3190,,270гр,270,,,,,https://aktobefood.kz/afsonafamily
+MK484,Afsona Family,Японская кухня,Сэт «Денвер»,11990,,850гр,850,,,,,https://aktobefood.kz/afsonafamily
+MK485,Afsona Family,Японская кухня,КАНАДА,3690,,290гр,290,,,,,https://aktobefood.kz/afsonafamily
+MK486,Afsona Family,Выпечка,Лепешка,490,,150гр,150,,,,,https://aktobefood.kz/afsonafamily
+MK487,Afsona Family,Выпечка,Хачапури по-мегрельски,3990,,450гр,450,,,,,https://aktobefood.kz/afsonafamily
+MK488,Afsona Family,Выпечка,Хачапури по-аджарски,3990,,450гр,450,,,,,https://aktobefood.kz/afsonafamily
+MK489,Afsona Family,Детское меню,Кроки бургер с говядиной,2990,,250гр,250,,,,говядина,https://aktobefood.kz/afsonafamily
+MK490,Afsona Family,Детское меню,МИНИ БУРГЕР С СЫРНЫМ СОУСОМ,3790,,430гр,430,,,,,https://aktobefood.kz/afsonafamily
+MK491,Afsona Family,Детское меню,Чикен поп корн,2290,,120гр,120,,,,курица,https://aktobefood.kz/afsonafamily
+MK492,Afsona Family,Холодные напитки,Лимонад малина-маракуйя,2690,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK493,Afsona Family,Холодные напитки,Лимонад восточный мохито,2690,,970мл,,970,,,,https://aktobefood.kz/afsonafamily
+MK494,Afsona Family,Холодные напитки,Лимонад киви-лемонграсс,2690,,970мл,,970,,,,https://aktobefood.kz/afsonafamily
+MK495,Afsona Family,Холодные напитки,Лимонад гранат-клубника,2990,,970мл,,970,,,,https://aktobefood.kz/afsonafamily
+MK496,Afsona Family,Холодные напитки,Coca-Cola,990,,250мл,,250,,,,https://aktobefood.kz/afsonafamily
+MK497,Afsona Family,Холодные напитки,Вода Turan б/г,1190,,500мл,,500,,,,https://aktobefood.kz/afsonafamily
+MK498,Afsona Family,Холодные напитки,Сок ананас,1990,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK499,Afsona Family,Холодные напитки,Сок апельсин,1990,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK500,Afsona Family,Холодные напитки,Сок вишня,1990,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK501,Afsona Family,Холодные напитки,Сок персик,1990,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK502,Afsona Family,Холодные напитки,Сок яблоко,1990,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK503,Afsona Family,Холодные напитки,Милкшейк «Карамелька»,2490,,250мл,,250,,,,https://aktobefood.kz/afsonafamily
+MK504,Afsona Family,Холодные напитки,Милкшейк «Сникерс»,2690,,350гр,350,,,,,https://aktobefood.kz/afsonafamily
+MK505,Afsona Family,Холодные напитки,Милкшейк «Ягодный твист»,3490,,350мл,,350,,,,https://aktobefood.kz/afsonafamily
+MK506,Afsona Family,Холодные напитки,Коктейль «Единорог»,2590,,270мл,,270,,,,https://aktobefood.kz/afsonafamily
+MK507,Afsona Family,Холодные напитки,Коктейль шоколадный «Орео»,2690,,270гр,270,,,,,https://aktobefood.kz/afsonafamily
+MK508,Afsona Family,Холодные напитки,Компот из сезонных ягод и фруктов 1 л,1490,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK509,Afsona Family,Холодные напитки,Компот из сухофруктов по-домашнему,1490,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK510,Afsona Family,Кисломолочные напитки,Айран турецкий,1890,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK511,Afsona Family,Кисломолочные напитки,Кумыс,3890,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK512,Afsona Family,Кисломолочные напитки,Шубат,3890,,1литр,,1000,,,,https://aktobefood.kz/afsonafamily
+MK513,Afsona Family,Комбо,Ташкентский на одного,4590,6760,,,,"салат ачичук, плов, лепёшка, компот из сезонных ягод и фруктов",,,https://aktobefood.kz/afsonafamily
+MK514,Afsona Family,Комбо,Ташкентский на двоих,8490,12030,,,,"салат ачичук ×2, плов ×2, лепёшка ×2, компот",,,https://aktobefood.kz/afsonafamily
+MK515,Afsona Family,Комбо,Мангал на двоих,9490,14920,,,,"шашлык из куриного бедра ×2, рис отварной ×2, салат из баклажана ×2, лепёшка ×2",,курица,https://aktobefood.kz/afsonafamily
+MK516,Afsona Family,Комбо,Fast Food на двоих,9990,13340,,,,"пицца Пепперони, пицца Маргарита, картофель фри, сырные кубики, кола 250 мл ×2",,,https://aktobefood.kz/afsonafamily
+MK517,Afsona Family,Комбо,Ассорти на 3-4х,22510,,,,,"Манты с тыквой 2 порции, люля кебаб из курицы 2 порции, мини-чебуреки 2 порции, хачапури по-Мегрельски 1 порция, компот из сухофруктов 2 литра.",,курица,https://aktobefood.kz/afsonafamily
+MK518,Sarqyt,Холодные закуски,Ассорти «Дастур»,8990,,320гр,320,,,,,https://aktobefood.kz/sarqyt
+MK519,Sarqyt,Холодные закуски,Ассорти «Nomad»,8590,,210гр,210,,,,,https://aktobefood.kz/sarqyt
+MK520,Sarqyt,Холодные закуски,Ассорти мясное «Саркыт»,7990,,330гр,330,,,,,https://aktobefood.kz/sarqyt
+MK521,Sarqyt,Холодные закуски,Ассорти овощное «Жайлау»,4290,,500гр,500,,,,,https://aktobefood.kz/sarqyt
+MK522,Sarqyt,Холодные закуски,Ассорти соленья,4590,,350гр,350,,,,,https://aktobefood.kz/sarqyt
+MK523,Sarqyt,Холодные закуски,Ассорти рыбное «Каспий»,9990,,220гр,220,,,,рыба,https://aktobefood.kz/sarqyt
+MK524,Sarqyt,Горячие закуски,Жилик май,2990,,540,,,,,,https://aktobefood.kz/sarqyt
+MK525,Sarqyt,Горячие закуски,Карын куырдак,4990,,240гр,240,,,,,https://aktobefood.kz/sarqyt
+MK526,Sarqyt,Горячие закуски,Салтанат,5990,,850гр,850,,,,,https://aktobefood.kz/sarqyt
+MK527,Sarqyt,Салаты,Салат «Дала самалы»,4490,,240гр,240,,,,,https://aktobefood.kz/sarqyt
+MK528,Sarqyt,Салаты,Салат «Шугыла»,4490,,280гр,280,,,,,https://aktobefood.kz/sarqyt
+MK529,Sarqyt,Салаты,Салат «Жайык»,4990,,310гр,310,,,,,https://aktobefood.kz/sarqyt
+MK530,Sarqyt,Салаты,Салат «Баянауыл»,3290,,310гр,310,,,,,https://aktobefood.kz/sarqyt
+MK531,Sarqyt,Салаты,Салат «Саркыт»,3290,,340гр,340,,,,,https://aktobefood.kz/sarqyt
+MK532,Sarqyt,Салаты,Салат баклажан,3290,,320гр,320,,,,,https://aktobefood.kz/sarqyt
+MK533,Sarqyt,Салаты,Салат «Боз дала»,4990,,280гр,280,,,,,https://aktobefood.kz/sarqyt
+MK534,Sarqyt,Салаты,Салат «Гулсара»,3290,,320гр,320,,,,,https://aktobefood.kz/sarqyt
+MK535,Sarqyt,Салаты,Салат «Томирис»,3290,,345гр,345,,,,,https://aktobefood.kz/sarqyt
+MK536,Sarqyt,Салаты,Салат «Коктем»,3290,,280гр,280,,,,,https://aktobefood.kz/sarqyt
+MK537,Sarqyt,Супы,Атырау балык сорпасы,5990,,500мл,,500,,,рыба,https://aktobefood.kz/sarqyt
+MK538,Sarqyt,Супы,Сорпа синир с бидай,3690,,480гр,480,,,,,https://aktobefood.kz/sarqyt
+MK539,Sarqyt,Супы,Сорпа из конины,4190,,500гр,500,,,,конина,https://aktobefood.kz/sarqyt
+MK540,Sarqyt,Супы,Сорпа из баранины,3990,,500гр,500,,,,баранина,https://aktobefood.kz/sarqyt
+MK541,Sarqyt,Супы,Шипа дам,4490,,400мл,,400,,,,https://aktobefood.kz/sarqyt
+MK542,Sarqyt,Супы,Сорпа карма,5990,,480гр,480,,,,,https://aktobefood.kz/sarqyt
+MK543,Sarqyt,Супы,Тушпара с куртом,3290,,500гр,500,,,,,https://aktobefood.kz/sarqyt
+MK544,Sarqyt,Супы,Кеспе из курицы,2290,,500гр,500,,,,курица,https://aktobefood.kz/sarqyt
+MK545,Sarqyt,Горячие блюда,Бешбармак из мясного ассорти,7990,,990гр,990,,,,,https://aktobefood.kz/sarqyt
+MK546,Sarqyt,Горячие блюда,Бешбармак из отварной конины,7990,,990гр,990,,,,конина,https://aktobefood.kz/sarqyt
+MK547,Sarqyt,Горячие блюда,Бешбармак из осетрины,12590,,990гр,990,,,,рыба,https://aktobefood.kz/sarqyt
+MK548,Sarqyt,Горячие блюда,Дария дам,7790,,400гр,400,,,,,https://aktobefood.kz/sarqyt
+MK549,Sarqyt,Горячие блюда,Куырдак из рыбы с дымком,9990,,430гр,430,,,,рыба,https://aktobefood.kz/sarqyt
+MK550,Sarqyt,Горячие блюда,Кымыз кабырга,8990,,460гр,460,,,,,https://aktobefood.kz/sarqyt
+MK551,Sarqyt,Горячие блюда,Куйрыкбасты казан тамак,10990,,480гр,480,,,,,https://aktobefood.kz/sarqyt
+MK552,Sarqyt,Горячие блюда,Щи куырдак,6990,,430гр,430,,,,,https://aktobefood.kz/sarqyt
+MK553,Sarqyt,Горячие блюда,Тай кабырга,8990,,450гр,450,,,,,https://aktobefood.kz/sarqyt
+MK554,Sarqyt,Горячие блюда,Куырдак «Дархан»,9590,,520гр,520,,,,,https://aktobefood.kz/sarqyt
+MK555,Sarqyt,Горячие блюда,Куырдак «Асжал»,8990,,420гр,420,,,,,https://aktobefood.kz/sarqyt
+MK556,Sarqyt,Горячие блюда,Казы кут,12990,,540гр,540,,,,конина,https://aktobefood.kz/sarqyt
+MK557,Sarqyt,Горячие блюда,Бужы,8990,,540гр,540,,,,,https://aktobefood.kz/sarqyt
+MK558,Sarqyt,Горячие блюда,Куырдак «Манас»,7690,,390гр,390,,,,,https://aktobefood.kz/sarqyt
+MK559,Sarqyt,Горячие блюда,Саржайлау,9490,,450гр,450,,,,,https://aktobefood.kz/sarqyt
+MK560,Sarqyt,Горячие блюда,Аскабак табак,7990,,580гр,580,,,,,https://aktobefood.kz/sarqyt
+MK561,Sarqyt,Горячие блюда,Авторские манты,7990,,510гр,510,,,,,https://aktobefood.kz/sarqyt
+MK562,Sarqyt,Горячие блюда,Коныр ас,6990,,400гр,400,,,,,https://aktobefood.kz/sarqyt
+MK563,Sarqyt,Горячие блюда,Каспий,13990,,480гр,480,,,,,https://aktobefood.kz/sarqyt
+MK564,Sarqyt,Горячие блюда,Тай куырдак,7590,,380гр,380,,,,,https://aktobefood.kz/sarqyt
+MK565,Sarqyt,Горячие блюда,Камбар ет,7590,,460гр,460,,,,,https://aktobefood.kz/sarqyt
+MK566,Sarqyt,Горячие блюда,Нан салма с куырдак,6690,,480гр,480,,,,,https://aktobefood.kz/sarqyt
+MK567,Sarqyt,Блюда из печи,Ет береке,6990,,820гр,820,,,,,https://aktobefood.kz/sarqyt
+MK568,Sarqyt,Блюда из печи,Калкатай,8590,,490гр,490,,,,,https://aktobefood.kz/sarqyt
+MK569,Sarqyt,Блюда из печи,Кумыранын купиясы,9990,,630гр,630,,,,,https://aktobefood.kz/sarqyt
+MK570,Sarqyt,Блюда из печи,Комбе ет кабырга,8990,,500гр,500,,,,,https://aktobefood.kz/sarqyt
+MK571,Sarqyt,Блюда на мангале,Култегин,10990,,510гр,510,,,,,https://aktobefood.kz/sarqyt
+MK572,Sarqyt,Блюда на мангале,Мясо маринованное в шубате,37990,,1400гр,1400,,,,,https://aktobefood.kz/sarqyt
+MK573,Sarqyt,Блюда на мангале,Вырезка гриль,8990,,,,,,,,https://aktobefood.kz/sarqyt
+MK574,Sarqyt,Блюда на мангале,Шашлык из ягненка,6990,,430гр,430,,,,баранина,https://aktobefood.kz/sarqyt
+MK575,Sarqyt,Блюда на мангале,Дала таны,5690,,340гр,340,,,,,https://aktobefood.kz/sarqyt
+MK576,Sarqyt,Блюда на мангале,Балсуйек медальоны,10990,,500гр,500,,,,,https://aktobefood.kz/sarqyt
+MK577,Sarqyt,Блюда на мангале,Жеруйык,7290,,390гр,390,,,,,https://aktobefood.kz/sarqyt
+MK578,Sarqyt,Блюда на мангале,Шашлык из говядины,8590,,430гр,430,,,,говядина,https://aktobefood.kz/sarqyt
+MK579,Sarqyt,Блюда на мангале,Шашлык из конины,7990,,430гр,430,,,,конина,https://aktobefood.kz/sarqyt
+MK580,Sarqyt,Блюда на мангале,Шашлык из рубленной баранины,5990,,460гр,460,,,,баранина,https://aktobefood.kz/sarqyt
+MK581,Sarqyt,Турецкая кухня,Тавук пирзала,3690,,467гр,467,,,,курица,https://aktobefood.kz/sarqyt
+MK582,Sarqyt,Турецкая кухня,Шашлык адана,4890,,800гр,800,,,,,https://aktobefood.kz/sarqyt
+MK583,Sarqyt,Турецкая кухня,Пиде кушбаши,4490,,,,,,,,https://aktobefood.kz/sarqyt
+MK584,Sarqyt,Турецкая кухня,Гювеч с говядиной,6490,,688гр,688,,,,говядина,https://aktobefood.kz/sarqyt
+MK585,Sarqyt,Турецкая кухня,Пиде с сыром,3290,,755гр,755,,,,,https://aktobefood.kz/sarqyt
+MK586,Sarqyt,Турецкая кухня,Тавук шашлык,6990,,810гр,810,,,,курица,https://aktobefood.kz/sarqyt
+MK587,Sarqyt,Турецкая кухня,Гювеч люля,5590,,738гр,738,,,,,https://aktobefood.kz/sarqyt
+MK588,Sarqyt,Турецкая кухня,Кос табак,13190,,1626гр,1626,,,,,https://aktobefood.kz/sarqyt
+MK589,Sarqyt,Турецкая кухня,Шашлык баранина,6490,,990гр,990,,,,баранина,https://aktobefood.kz/sarqyt
+MK590,Sarqyt,Турецкая кухня,Мини шашлычки баранина,5790,,728гр,728,,,,баранина,https://aktobefood.kz/sarqyt
+MK591,Sarqyt,Турецкая кухня,Пиде с фаршем,3790,,920гр,920,,,,,https://aktobefood.kz/sarqyt
+MK592,Sarqyt,Турецкая кухня,Гювеч с курицей,4590,,738гр,738,,,,курица,https://aktobefood.kz/sarqyt
+MK593,Sarqyt,Турецкая кухня,Али назик,7990,,900гр,900,,,,,https://aktobefood.kz/sarqyt
+MK594,Sarqyt,Турецкая кухня,Рулет из баранины,7290,,826гр,826,,,,баранина,https://aktobefood.kz/sarqyt
+MK595,Sarqyt,Турецкая кухня,Шашлык из крылышек,5190,,1146гр,1146,,,,курица,https://aktobefood.kz/sarqyt
+MK596,Sarqyt,Турецкая кухня,Бейти кебаб,5290,,645гр,645,,,,,https://aktobefood.kz/sarqyt
+MK597,Sarqyt,Турецкая кухня,Изгара кофте,5990,,840гр,840,,,,,https://aktobefood.kz/sarqyt
+MK598,Sarqyt,Гарниры,Картофельное пюре,1290,,260гр,260,,,,,https://aktobefood.kz/sarqyt
+MK599,Sarqyt,Гарниры,Рис,890,,230гр,230,,,,,https://aktobefood.kz/sarqyt
+MK600,Sarqyt,Гарниры,Овощи гриль,1790,,250гр,250,,,,,https://aktobefood.kz/sarqyt
+MK601,Sarqyt,Гарниры,Картофельные дольки,890,,180гр,180,,,,,https://aktobefood.kz/sarqyt
+MK602,Sarqyt,Гарниры,Булгур,1290,,210гр,210,,,,,https://aktobefood.kz/sarqyt
+MK603,Sarqyt,Гарниры,Картофель фри,1290,,180гр,180,,,,,https://aktobefood.kz/sarqyt
+MK604,Sarqyt,Выпечка,Баурсаки с балкаймаком,2190,,450гр,450,,,,,https://aktobefood.kz/sarqyt
+MK605,Sarqyt,Выпечка,Таба нан,1090,,560гр,560,,,,,https://aktobefood.kz/sarqyt
+MK606,Sarqyt,Выпечка,Нан шелпек иримшикпен,3990,,1050гр,1050,,,,,https://aktobefood.kz/sarqyt
+MK607,Sarqyt,Выпечка,Нан шелпек туралган етпен,7290,,940гр,940,,,,,https://aktobefood.kz/sarqyt
+MK608,Sarqyt,Выпечка,Лепешка «Саркыт»,990,,250гр,250,,,,,https://aktobefood.kz/sarqyt
+MK609,Sarqyt,Выпечка,Самса табак,3190,,560гр,560,,,,,https://aktobefood.kz/sarqyt
+MK610,Sarqyt,Выпечка,Хлебная корзина,1990,,850гр,850,,,,,https://aktobefood.kz/sarqyt
+MK611,Sarqyt,Холодные напитки,Компот из копченого урюка,1690,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK612,Sarqyt,Холодные напитки,Компот из сезонных ягод 1 л,1690,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK613,Sarqyt,Холодные напитки,Морс ягодный,2290,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK614,Sarqyt,Лимонады,Лимонад фруктово-ягодный,2490,,940мл,,940,,,,https://aktobefood.kz/sarqyt
+MK615,Sarqyt,Лимонады,Лимонад мохито,2490,,910мл,,910,,,,https://aktobefood.kz/sarqyt
+MK616,Sarqyt,Лимонады,Лимонад киви-яблоко,2490,,940мл,,940,,,,https://aktobefood.kz/sarqyt
+MK617,Sarqyt,Лимонады,Лимонад юдзу с мятой,2490,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK618,Sarqyt,Лимонады,Лимонад малина-маракуйя 1 л,2490,,940мл,,940,,,,https://aktobefood.kz/sarqyt
+MK619,Sarqyt,Прохладительные напитки,Сок Пико в ассортименте,2290,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK620,Sarqyt,Прохладительные напитки,Вода Туран с/г,1290,,500мл,,500,,,,https://aktobefood.kz/sarqyt
+MK621,Sarqyt,Прохладительные напитки,Боржоми,1790,,500мл,,500,,,,https://aktobefood.kz/sarqyt
+MK622,Sarqyt,Прохладительные напитки,Кока-Кола,990,,250мл,,250,,,,https://aktobefood.kz/sarqyt
+MK623,Sarqyt,Кисломолочные напитки,Кымыз бал 1 л,3900,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK624,Sarqyt,Кисломолочные напитки,Айран,2690,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK625,Sarqyt,Кисломолочные напитки,Шубат,3900,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK626,Sarqyt,Кисломолочные напитки,Салкындатылган коже,2090,,1литр,,1000,,,,https://aktobefood.kz/sarqyt
+MK627,Traveler's Coffee,Спешл меню,Латте Ube ice,1890,,400мл,,400,,,,https://aktobefood.kz/travelerscoffee
+MK628,Traveler's Coffee,Спешл меню,Латте Ube hot,1690,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK629,Traveler's Coffee,Спешл меню,Латте Golden Coconut,2490,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK630,Traveler's Coffee,Спешл меню,Лимонад мандарин-лайм,1390,,400мл,,400,,,,https://aktobefood.kz/travelerscoffee
+MK631,Traveler's Coffee,Спешл меню,Айс ти Orange Bloom,1890,,400мл,,400,,,,https://aktobefood.kz/travelerscoffee
+MK632,Traveler's Coffee,Спешл меню,Чай медовый инжир,2290,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK633,Traveler's Coffee,Спешл меню,Чай слива-тимьян,2290,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK634,Traveler's Coffee,Спешл меню,Чай «Шелковый путь»,2290,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK635,Traveler's Coffee,Спешл меню,Чай «Яблочный штрудель»,2590,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK636,Traveler's Coffee,Спешл меню,Салат с креветками Fresh Mix,3490,,200гр,200,,,,морепродукты,https://aktobefood.kz/travelerscoffee
+MK637,Traveler's Coffee,Спешл меню,Шницель с рисом,3390,,450,,,,,курица,https://aktobefood.kz/travelerscoffee
+MK638,Traveler's Coffee,Спешл меню,Круассан «Бенедикт»,4290,,250гр,250,,,,,https://aktobefood.kz/travelerscoffee
+MK639,Traveler's Coffee,Спешл меню,Фирменный завтрак,5590,,400гр,400,,,,,https://aktobefood.kz/travelerscoffee
+MK640,Traveler's Coffee,Спешл меню,Стрипсы,2590,,180гр,180,,,,,https://aktobefood.kz/travelerscoffee
+MK641,Traveler's Coffee,Спешл меню,Наггетсы,2190,,200гр,200,,,,курица,https://aktobefood.kz/travelerscoffee
+MK642,Traveler's Coffee,Спешл меню,Сырные палочки,2590,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK643,Traveler's Coffee,Спешл меню,Якитори,2790,,300гр,300,,,,,https://aktobefood.kz/travelerscoffee
+MK644,Traveler's Coffee,Спешл меню,Вафли «Берри микс»,2590,,300гр,300,,,,,https://aktobefood.kz/travelerscoffee
+MK645,Traveler's Coffee,Спешл меню,Cheeseburger,4590,,520гр,520,,,,,https://aktobefood.kz/travelerscoffee
+MK646,Traveler's Coffee,Спешл меню,Chickenburger,3290,,500гр,500,,,,курица,https://aktobefood.kz/travelerscoffee
+MK647,Traveler's Coffee,Спешл меню,W бургер,4990,,500гр,500,,,,,https://aktobefood.kz/travelerscoffee
+MK648,Traveler's Coffee,Спешл меню,Круассан с авокадо,3490,,260гр,260,,,,,https://aktobefood.kz/travelerscoffee
+MK649,Traveler's Coffee,Спешл меню,Круассан с семгой,3490,,270гр,270,,,,рыба,https://aktobefood.kz/travelerscoffee
+MK650,Traveler's Coffee,Спешл меню,Круассан с курицей,2590,,270гр,270,,,,курица,https://aktobefood.kz/travelerscoffee
+MK651,Traveler's Coffee,Спешл меню,Паста болоньезе,2490,,250гр,250,,,,,https://aktobefood.kz/travelerscoffee
+MK652,Traveler's Coffee,Спешл меню,Турецкий завтрак,4290,,500гр,500,,,,,https://aktobefood.kz/travelerscoffee
+MK653,Traveler's Coffee,Спешл меню,Менемен с моцареллой,2290,,250гр,250,,,,,https://aktobefood.kz/travelerscoffee
+MK654,Traveler's Coffee,Спешл меню,Пельмени со сметаной,1490,,400гр,400,,,,,https://aktobefood.kz/travelerscoffee
+MK655,Traveler's Coffee,Спешл меню,Бефстроганов с картофельным пюре,5290,,500гр,500,,,,,https://aktobefood.kz/travelerscoffee
+MK656,Traveler's Coffee,Спешл меню,Паста с суджуком,3790,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK657,Traveler's Coffee,Спешл меню,Салат Chicken Unagi,2390,,250гр,250,,,,курица,https://aktobefood.kz/travelerscoffee
+MK658,Traveler's Coffee,Завтраки,Сырники,2790,,210гр,210,,,,,https://aktobefood.kz/travelerscoffee
+MK659,Traveler's Coffee,Завтраки,Норвежский омлет,4490,,410гр,410,,,,,https://aktobefood.kz/travelerscoffee
+MK660,Traveler's Coffee,Завтраки,Деревенский завтрак,2190,,320гр,320,,,,,https://aktobefood.kz/travelerscoffee
+MK661,Traveler's Coffee,Завтраки,Баварский завтрак,2990,,320гр,320,,,,,https://aktobefood.kz/travelerscoffee
+MK662,Traveler's Coffee,Завтраки,Кокосовый пудинг с чиа,2290,,235гр,235,,,,,https://aktobefood.kz/travelerscoffee
+MK663,Traveler's Coffee,Завтраки,Блины с ягодами,2790,,210гр,210,,,,,https://aktobefood.kz/travelerscoffee
+MK664,Traveler's Coffee,Завтраки,Блины с лососем,3290,,210гр,210,,,,рыба,https://aktobefood.kz/travelerscoffee
+MK665,Traveler's Coffee,Завтраки,Блины с рваным мясом,3590,,250гр,250,,,,,https://aktobefood.kz/travelerscoffee
+MK666,Traveler's Coffee,Завтраки,Шакшука,2390,,290гр,290,,,,,https://aktobefood.kz/travelerscoffee
+MK667,Traveler's Coffee,Завтраки,Авокадо тост,3090,,250гр,250,,,,,https://aktobefood.kz/travelerscoffee
+MK668,Traveler's Coffee,Завтраки,Каша овсяная,990,,220гр,220,,,,,https://aktobefood.kz/travelerscoffee
+MK669,Traveler's Coffee,Завтраки,Каша рисовая на кокосовом молоке,1390,,260гр,260,,,,,https://aktobefood.kz/travelerscoffee
+MK670,Traveler's Coffee,Завтраки,Вафли с бананом,2190,,310гр,310,,,,,https://aktobefood.kz/travelerscoffee
+MK671,Traveler's Coffee,Закуски,Ролл с цыплёнком,2190,,230гр,230,,,,курица,https://aktobefood.kz/travelerscoffee
+MK672,Traveler's Coffee,Закуски,Сэндвич «Клаб»,2890,,480гр,480,,,,,https://aktobefood.kz/travelerscoffee
+MK673,Traveler's Coffee,Закуски,Сэндвич с лососем,2890,,230гр,230,,,,рыба,https://aktobefood.kz/travelerscoffee
+MK674,Traveler's Coffee,Закуски,Кесадилья с цыпленком и овощами,2490,,230гр,230,,,,курица,https://aktobefood.kz/travelerscoffee
+MK675,Traveler's Coffee,Салаты,«Цезарь» с креветками,3190,,200гр,200,,,,морепродукты,https://aktobefood.kz/travelerscoffee
+MK676,Traveler's Coffee,Салаты,Салат с печёной свеклой,2390,,260гр,260,,,,,https://aktobefood.kz/travelerscoffee
+MK677,Traveler's Coffee,Салаты,«Цезарь» с курицей,2690,,200гр,200,,,,курица,https://aktobefood.kz/travelerscoffee
+MK678,Traveler's Coffee,Салаты,Греческий,2190,,220гр,220,,,,,https://aktobefood.kz/travelerscoffee
+MK679,Traveler's Coffee,Салаты,Поке боул с цыплёнком,2190,,300гр,300,,,,курица,https://aktobefood.kz/travelerscoffee
+MK680,Traveler's Coffee,Салаты,Поке боул с лососем,3790,,270гр,270,,,,рыба,https://aktobefood.kz/travelerscoffee
+MK681,Traveler's Coffee,Супы,Сырный крем-суп,1990,,300гр,300,,,,,https://aktobefood.kz/travelerscoffee
+MK682,Traveler's Coffee,Супы,Суп пюре из чечевицы,1390,,300гр,300,,,,,https://aktobefood.kz/travelerscoffee
+MK683,Traveler's Coffee,Супы,Грибной крем-суп,1590,,300гр,300,,,,,https://aktobefood.kz/travelerscoffee
+MK684,Traveler's Coffee,Супы,Суп том ям,3690,,300гр,300,,,,,https://aktobefood.kz/travelerscoffee
+MK685,Traveler's Coffee,Супы,Борщ,1990,,400гр,400,,,,,https://aktobefood.kz/travelerscoffee
+MK686,Traveler's Coffee,Супы,Куриный суп с лапшой,1290,,350гр,350,,,,курица,https://aktobefood.kz/travelerscoffee
+MK687,Traveler's Coffee,Горячие блюда,Бифштекс с глазуньей,3390,,420гр,420,,,,говядина,https://aktobefood.kz/travelerscoffee
+MK688,Traveler's Coffee,Горячие блюда,Цыпленок том ям,2490,,210гр,210,,,,курица,https://aktobefood.kz/travelerscoffee
+MK689,Traveler's Coffee,Горячие блюда,Куриная грудка на гриле,2790,,210гр,210,,,,курица,https://aktobefood.kz/travelerscoffee
+MK690,Traveler's Coffee,Паста,Паста карбонара,2590,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK691,Traveler's Coffee,Паста,Паста с курицей и грибами,3090,,170гр,170,,,,курица,https://aktobefood.kz/travelerscoffee
+MK692,Traveler's Coffee,Паста,Паста с креветками,3590,,210гр,210,,,,морепродукты,https://aktobefood.kz/travelerscoffee
+MK693,Traveler's Coffee,Паста,Лапша wok с говядиной,2690,,320гр,320,,,,говядина,https://aktobefood.kz/travelerscoffee
+MK694,Traveler's Coffee,Паста,Лапша wok с курицей,1490,,320гр,320,,,,курица,https://aktobefood.kz/travelerscoffee
+MK695,Traveler's Coffee,Гарниры,Рис с овощами,990,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK696,Traveler's Coffee,Гарниры,Картофельные дольки с травами,790,,150гр,150,,,,,https://aktobefood.kz/travelerscoffee
+MK697,Traveler's Coffee,Гарниры,Брокколи в арахисовой панировке,1090,,100гр,100,,,,,https://aktobefood.kz/travelerscoffee
+MK698,Traveler's Coffee,Гарниры,Картофельное пюре,590,,150гр,150,,,,,https://aktobefood.kz/travelerscoffee
+MK699,Traveler's Coffee,Гарниры,Картофель фри,1090,,140гр,140,,,,,https://aktobefood.kz/travelerscoffee
+MK700,Traveler's Coffee,Хлеб,Гренки к супу,200,,10гр,10,,,,,https://aktobefood.kz/travelerscoffee
+MK701,Traveler's Coffee,Хлеб,Багет французский,300,,80гр,80,,,,,https://aktobefood.kz/travelerscoffee
+MK702,Traveler's Coffee,Хлеб,Чиабатта ржаная,300,,120гр,120,,,,,https://aktobefood.kz/travelerscoffee
+MK703,Traveler's Coffee,Хлеб,Тост американский,250,,40гр,40,,,,,https://aktobefood.kz/travelerscoffee
+MK704,Traveler's Coffee,Хлеб,Хлеб цельнозерновой,300,,80гр,80,,,,,https://aktobefood.kz/travelerscoffee
+MK705,Traveler's Coffee,Десерты,Чизкейк «Сан-Себастьян»,2390,,180гр,180,,,,,https://aktobefood.kz/travelerscoffee
+MK706,Traveler's Coffee,Десерты,Фисташковый рулет,2890,,250гр,250,,,,,https://aktobefood.kz/travelerscoffee
+MK707,Traveler's Coffee,Десерты,Торт «Красный бархат»,1390,,160гр,160,,,,,https://aktobefood.kz/travelerscoffee
+MK708,Traveler's Coffee,Десерты,Торт морковный,1490,,180,,,,,,https://aktobefood.kz/travelerscoffee
+MK709,Traveler's Coffee,Десерты,Торт «Наполеон»,1990,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK710,Traveler's Coffee,Десерты,Торт «Медовик»,1990,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK711,Traveler's Coffee,Десерты,Круассан с миндалем,1590,,150гр,150,,,,,https://aktobefood.kz/travelerscoffee
+MK712,Traveler's Coffee,Десерты,Круассан с шоколадом,1590,,160гр,160,,,,,https://aktobefood.kz/travelerscoffee
+MK713,Traveler's Coffee,Десерты,Круассан с сыром,1590,,140гр,140,,,,,https://aktobefood.kz/travelerscoffee
+MK714,Traveler's Coffee,Снеки,Шоколад дубайский L,5990,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK715,Traveler's Coffee,Снеки,Шоколад дубайский S,3490,,120гр,120,,,,,https://aktobefood.kz/travelerscoffee
+MK716,Traveler's Coffee,Снеки,Шоколад Angel Hair,5990,,200гр,200,,,,,https://aktobefood.kz/travelerscoffee
+MK717,Traveler's Coffee,Холодные напитки,Лимонад манго-маракуйя,1790,,320мл,,320,,,,https://aktobefood.kz/travelerscoffee
+MK718,Traveler's Coffee,Холодные напитки,Морс клюквенный,990,,250мл,,250,,,,https://aktobefood.kz/travelerscoffee
+MK719,Traveler's Coffee,Холодные напитки,Мохито,1390,,470мл,,470,,,,https://aktobefood.kz/travelerscoffee
+MK720,Traveler's Coffee,Холодные напитки,Фреш морковный,1390,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK721,Traveler's Coffee,Холодные напитки,Фреш яблочный,2190,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK722,Traveler's Coffee,Холодные напитки,Фреш апельсиновый,2790,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK723,Traveler's Coffee,Холодные напитки,Бамбл кофе,2890,,280мл,,280,,,,https://aktobefood.kz/travelerscoffee
+MK724,Traveler's Coffee,Холодные напитки,Эспрессо тоник,1690,,350мл,,350,,,,https://aktobefood.kz/travelerscoffee
+MK725,Traveler's Coffee,Холодные напитки,Смузи манго-облепиха,2790,,350мл,,350,,,,https://aktobefood.kz/travelerscoffee
+MK726,Traveler's Coffee,Холодные напитки,Смузи фруктовый микс,2790,,350мл,,350,,,,https://aktobefood.kz/travelerscoffee
+MK727,Traveler's Coffee,Напитки,Ред Булл,1990,,150мл,,150,,,,https://aktobefood.kz/travelerscoffee
+MK728,Traveler's Coffee,Напитки,Вода Туран газ,1290,,500мл,,500,,,,https://aktobefood.kz/travelerscoffee
+MK729,Traveler's Coffee,Напитки,Вода Туран негаз,1290,,500мл,,500,,,,https://aktobefood.kz/travelerscoffee
+MK730,Traveler's Coffee,Напитки,Вода Bon Aqua негаз,590,,500мл,,500,,,,https://aktobefood.kz/travelerscoffee
+MK731,Traveler's Coffee,Напитки,Вода Bon Aqua газ,590,,500мл,,500,,,,https://aktobefood.kz/travelerscoffee
+MK732,Traveler's Coffee,Напитки,Сок Piko яблоко,690,,200мл,,200,,,,https://aktobefood.kz/travelerscoffee
+MK733,Traveler's Coffee,Напитки,Сок Piko апельсин,690,,200мл,,200,,,,https://aktobefood.kz/travelerscoffee
+MK734,Traveler's Coffee,Напитки,Боржоми,1690,,500мл,,500,,,,https://aktobefood.kz/travelerscoffee
+MK735,Traveler's Coffee,Напитки,Фьюз Ти,990,,500мл,,500,,,,https://aktobefood.kz/travelerscoffee
+MK736,Traveler's Coffee,Напитки,Фанта,990,,250мл,,250,,,,https://aktobefood.kz/travelerscoffee
+MK737,Traveler's Coffee,Напитки,Спрайт,990,,250мл,,250,,,,https://aktobefood.kz/travelerscoffee
+MK738,Traveler's Coffee,Напитки,Кока-Кола,990,,250мл,,250,,,,https://aktobefood.kz/travelerscoffee
+MK739,Traveler's Coffee,Напитки,Сок в ассортименте,1490,,1 литр,,1000,,,,https://aktobefood.kz/travelerscoffee
+MK740,Traveler's Coffee,Горячие напитки,Капучино L,1690,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK741,Traveler's Coffee,Горячие напитки,Капучино S,1190,,200мл,,200,,,,https://aktobefood.kz/travelerscoffee
+MK742,Traveler's Coffee,Горячие напитки,Латте L,1890,,400мл,,400,,,,https://aktobefood.kz/travelerscoffee
+MK743,Traveler's Coffee,Горячие напитки,Латте S,1390,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK744,Traveler's Coffee,Горячие напитки,Американо L,1190,,250мл,,250,,,,https://aktobefood.kz/travelerscoffee
+MK745,Traveler's Coffee,Горячие напитки,Американо S,1190,,150мл,,150,,,,https://aktobefood.kz/travelerscoffee
+MK746,Traveler's Coffee,Горячие напитки,Капучино на кокосовом молоке L,2390,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK747,Traveler's Coffee,Горячие напитки,Капучино на кокосовом молоке S,1890,,200мл,,200,,,,https://aktobefood.kz/travelerscoffee
+MK748,Traveler's Coffee,Горячие напитки,Латте на кокосовом молоке L,2790,,400мл,,400,,,,https://aktobefood.kz/travelerscoffee
+MK749,Traveler's Coffee,Горячие напитки,Латте на миндальном молоке L,2790,,400мл,,400,,,,https://aktobefood.kz/travelerscoffee
+MK750,Traveler's Coffee,Горячие напитки,Латте на кокосовом молоке S,2090,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK751,Traveler's Coffee,Горячие напитки,Латте на миндальном молоке S,2090,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK752,Traveler's Coffee,Горячие напитки,Капучино крим L,2090,,300мл,,300,,,,https://aktobefood.kz/travelerscoffee
+MK753,Traveler's Coffee,Горячие напитки,Капучино крим S,1490,,180мл,,180,,,,https://aktobefood.kz/travelerscoffee
+MK754,Traveler's Coffee,Горячие напитки,Раф классический,1750,,280мл,,280,,,,https://aktobefood.kz/travelerscoffee
+MK755,Traveler's Coffee,Авторский чай,Чай имбирный,2590,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK756,Traveler's Coffee,Авторский чай,Чай малиновый,2390,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK757,Traveler's Coffee,Авторский чай,Чай манго-маракуйя,2890,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK758,Traveler's Coffee,Авторский чай,Чай ягодный,2890,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK759,Traveler's Coffee,Авторский чай,Чай марокканский,2290,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK760,Traveler's Coffee,Авторский чай,Чай облепиховый,2290,,800мл,,800,,,,https://aktobefood.kz/travelerscoffee
+MK761,Traveler's Coffee,Комбо,Комбо №1 на двоих,7990,10750,,,,"паста с курицей и грибами, паста карбонара, чечевичный суп 300 мл, куриный суп с лапшой 300 мл, облепиховый чай 800 мл",,курица,https://aktobefood.kz/travelerscoffee
+MK762,Traveler's Coffee,Комбо,Комбо №2 с бургерами на двоих,8990,13450,,,,"чикенбургер, чизбургер, пицца Маргарита, кока-кола 250 мл ×2",,курица,https://aktobefood.kz/travelerscoffee
+MK763,Traveler's Coffee,Комбо,Комбо №3 с завтраками на двоих,6990,10660,,,,"деревенский завтрак, баварский завтрак, сырники, малиновый чай 800 мл",,,https://aktobefood.kz/travelerscoffee

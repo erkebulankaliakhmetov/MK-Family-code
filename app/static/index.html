@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>MK Family AI · Актобе</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <script defer src="/static/common.js"></script>
+    <script defer src="/static/chat.js"></script>
+  </head>
+  <body>
+    <header><nav id="nav"></nav></header>
+    <main class="workspace">
+      <section class="panel chat">
+        <div id="chathead"></div>
+        <div id="thread" aria-live="polite" role="log"></div>
+        <div id="compose">
+          <div class="toolbar"></div>
+          <div id="recordPanel" hidden>
+            <span id="recordLabel"></span>
+            <meter id="level" min="0" max="1" value="0" aria-label="Уровень звука"></meter>
+            <button type="button" id="discard"></button>
+          </div>
+          <form id="entry">
+            <button type="button" id="attach"></button
+            ><input
+              type="text"
+              id="text"
+              maxlength="900"
+              autocomplete="off"
+              required
+            />
+            <select id="voiceLanguage" aria-label="Язык записи" hidden>
+              <option value="auto">Авто</option>
+              <option value="kk">ҚАЗ</option>
+              <option value="ru">РУС</option>
+            </select>
+            <button type="button" id="mic"></button
+            ><button class="send" id="send"></button>
+          </form>
+          <input hidden id="file" type="file" accept="audio/*,.webm,.opus,.ogg,.m4a" />
+        </div>
+      </section>
+      <aside>
+        <section class="panel" id="basket"></section>
+        <section class="panel" id="delivery"></section>
+      </aside>
+    </main>
+    <dialog id="menu">
+      <div class="modalhead"></div>
+      <div class="filter">
+        <input id="search" maxlength="90" type="search" /><select
+          id="restaurant"
+        ></select
+        ><select id="category"></select>
+      </div>
+      <div id="catalog"></div>
+    </dialog>
+    <dialog id="reset"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

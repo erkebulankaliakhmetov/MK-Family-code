@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Оператор · MK Family AI</title>
+    <link rel="icon" href="/static/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/operator.css" />
+    <script defer src="/static/common.js"></script>
+    <script defer src="/static/operator.js"></script>
+  </head>
+  <body>
+    <header><nav></nav></header>
+    <main class="opmain">
+      <form class="panel" id="login">
+        <div id="loginlogo"></div>
+        <h1>Панель оператора</h1>
+        <p>Вход для команды MK Family</p>
+        <label for="password">Пароль</label
+        ><input
+          type="password"
+          id="password"
+          autocomplete="current-password"
+          required
+          maxlength="200"
+        /><button class="primary">Войти</button>
+        <div id="hint" role="status"></div>
+      </form>
+      <section hidden id="desk">
+        <div class="title">
+          <h1>Заказы и обращения</h1>
+          <button id="sync" class="outline">Обновить</button>
+        </div>
+        <details id="stock" class="panel">
+          <summary>Меню · наличие и цены</summary>
+          <form class="controls" id="lookup">
+            <input id="sku" aria-label="ID позиции" placeholder="MK007" required maxlength="8" />
+            <button class="outline">Найти</button>
+          </form>
+          <p id="stockTitle" role="status"></p>
+          <form class="controls" id="editStock" hidden>
+            <label>Цена, ₸ <input id="cost" type="number" required min="1" max="1000000"/></label>
+            <label><input type="checkbox" id="listed"/> В наличии</label>
+            <button class="primary">Сохранить</button>
+          </form>
+        </details>
+        <div id="connection" class="panel" role="status" hidden></div>
+        <div id="tabs"></div>
+        <div id="errors"></div>
+        <div id="orders"></div>
+        <div id="analytics" hidden></div>
+      </section>
+    </main>
+    <dialog id="detail"></dialog>
+    <div id="toast" hidden></div>
+  </body>
+</html>
